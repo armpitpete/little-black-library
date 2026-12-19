@@ -29,18 +29,18 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 
 | Page(s) | Printed reading / decision | Editorial action |
 |---:|---|---|
-| 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country`; page 6 comma after `Thoughts` | Retained printed spellings; restored the missing comma after `Thoughts`; removed line-division hyphenation in `livelyhood`; corrected missed italic spans on pages 5–6 (`Beggars`, `all in Rags`, `heels`, `Mothers`, `Fathers`, `is, in the present deplorable state of the Kingdom`, `professed Beggers`, `Schemes of our Projectors`). |
-| 6 | `is, in the present deplorable state of the Kingdom,`; `common-wealth would`; `professed Beggers` | Restored commas, removed an inserted comma, and retained the printed `Beggers` spelling. |
-| 7–8 | `it's Dam`; `Solar a Year`; `Livelyhood`; `Children die`; `Substract`; `...provided for, which...` | Confirmed `it's Dam` and the printed spelling `Substract` from the original page images; checked the other listed readings. Corrected missed italic spans on page 7 (`Scraps`, `Parents`, `Parish`, `Women`) and page 8 (`by Stealing` only, `Cavan`, `so renowned for the quickest proficiency in that Art`). |
+| 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country`; page 6 comma after `Thoughts` | Retained printed spellings; restored the missing comma after `Thoughts`; removed line-division hyphenation in `livelyhood`; corrected missed italic spans on pages 5–6 (`Beggars`, `all in Rags`, `heels`, `Mothers`, `Fathers`, `is in the present deplorable state of the Kingdom`, `professed Beggers`, `Schemes of our Projectors`; page 7 `just dropt from it's Dam`). |
+| 6 | `Fathers, is in the present deplorable state of the Kingdom`; `common-wealth would`; `professed Beggers` | Removed the unsupported comma after `is`; retained the comma after `Fathers` and the printed `Beggers` spelling. |
+| 7–8 | `it's Dam`; `Solar a Year`; `Livelyhood`; `Children die`; `Substract`; `...provided for, which...` | Confirmed `it's Dam` and the printed spelling `Substract` from the original page images; checked the other listed readings. Corrected missed italic spans on page 7 (`Scraps`, `Parents`, `Parish`, `Women`) and page 8 (`by Stealing`; `Cavan`; the complete italic phrase `so renowned for the quickest proficiency in that Art`; `just dropt from it's Dam` on page 7). |
 | 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust`; no comma after `may` in `may at a year Old`; italic `London`, `Sheep, black Cattle, or Swine`, and `one Male` | Corrected transcription errors, removed the unsupported comma after `may`, restored confirmed italic spans and retained the printed historical forms. |
-| 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included`; no comma after `Parents` or `said`; italic `Winter` | Corrected spelling and number; removed two commas absent from the printing; restored the italic `Winter`; retained the printed spelling `Begger's`. |
+| 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; colon after `Year`; no comma after `Parents` or `said`; italic `Winter`; italic `Papists` only in `Number of Papists` | Corrected spelling and number; removed unsupported commas; restored the colon after `Year`, the italic `Winter`, and the correct `Papists` italic boundary; retained printed `Begger's`. |
 | 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
 | 11–13 | `parts of it; and Butchers`; `Practice; (although...)`; `how well so ever intended`; `crucifyed`; `accidently` | Corrected punctuation and restored the original printed spellings `crucifyed` and `accidently`; preserved the two-word reading `so ever`. |
 | 14 | `Tithes`; `Maintenance`; `lyable to Distress`; `Money a Thing unknown` | Corrected spelling, removed an inserted article and restored capitals. |
 | 15–16 | `Yearly Child`; `Barrell'd Beef` on page 15; `Carcases` on page 16; `merry Meetings` | Corrected `Yearling`; restored the printed double-l spelling `Barrell'd`; retained the page-specific spelling `Carcases` on page 16. |
 | 16–17 | `and ’twas indeed`; `Glimpse of Hope`; `put them in Practice` | Restored the contraction and printed wording/capitalisation. Small-cap words are represented in uppercase in the text. |
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
-| 19 | Final paragraph punctuation and capitalisation; `FINIS.` | Restored the closing paragraph and the printer's end mark. |
+| 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |\n| 16 | `Brevity:` | Restored the printed colon rather than a full stop. |\n| 19 | Semicolons after `Heart`, `Trade`, `through` and `Sustenance`; `FINIS.` | Restored the punctuation visible in the original scan; preserved the closing printer's end mark. |
 
 The manuscript now uses Markdown italics for clearly confirmed emphases. Uppercase `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `ENGLAND` represent the scan's small capitals; the final design should use actual small-cap styling.
 
@@ -248,7 +248,7 @@ The following source-based corrections have now been applied and retrieved again
 
 The current manuscript's Markdown emphasis markers are balanced (224 asterisks; even count). This is a syntax sanity check only, not proof that every italic span is correct.
 
-The page images have been reviewed visually and several line-level corrections have been applied. **The exhaustive word-and-punctuation collation across every line of pages 5–19 is still not complete.** In particular, pages 11–19 still require a separate punctuation/wording pass beyond the visual and typographic review. Do not describe the manuscript as fully collated.
+The earlier page 5–19 visual review was incomplete. A fresh page-by-page comparison of all fifteen printed pages has now been performed against the original scan. Additional wording, punctuation and italic-boundary corrections are recorded in the dated entries below. The source-comparison pass is complete; an independent verification pass against the updated manuscript and a final typographic proof remain required before acceptance.
 
 **Status: WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.**
 
@@ -361,3 +361,57 @@ Manuscript commit: `385f16ff68c9dbff942dbefc145a71a88a6d83ac`. Source: printed p
 The page 6 source reads `Fathers, is in the present deplorable state of the Kingdom,` with no comma after `is`. The manuscript had an unsupported comma after `is`; it has been removed. The italic span remains `is in the present deplorable state of the Kingdom`.
 
 Manuscript commit: `15f448dcc09d15e5a2ac51f3dd910e5af1d4332f`. Source: printed page 6, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
+
+
+## Consolidated page-by-page source audit — 19 December 2026
+
+A fresh visual comparison was completed for every printed page 5–19 using individual page renders from the preserved original PDF. Each render returned source SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`. The working manuscript was retrieved from the current branch and compared page by page. The corrections below were committed to the manuscript and fetched again from GitHub.
+
+### Additional confirmed corrections from this audit
+
+| Page | Source reading / evidence | Manuscript correction |
+|---:|---|---|
+| 6 | `Fathers, is in the present deplorable state of the Kingdom` | Removed the unsupported comma after `is`; italic span now reads `is in the present deplorable state of the Kingdom`. |
+| 7 | `just dropt from it's Dam` is italic | Restored the full italic span. |
+| 8 | `so renowned for the quickest proficiency in that Art` is italic throughout | Extended italics to include `so renowned for`, not only `the quickest proficiency...`. |
+| 10 | `and in a solar Year: if tolerably nursed` | Replaced comma after `Year` with the printed colon. Narrowed italics in `Number of Papists` to `Papists` only. |
+| 13 | Italics fall on `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; also `Play-House` and `Assemblies` | Removed italics from intervening conjunctions/prepositions and separated the two italicised place/event words. |
+| 16 | `...studious of Brevity:` | Replaced the manuscript full stop with the printed colon. |
+| 19 | `through; by the Oppression`; `Sustenance; with neither House`; `Trade; providing` | Restored all three semicolons. The semicolon after `Heart` was separately confirmed by the 500-DPI crop. |
+
+### Current page-join reconciliation
+
+The fourteen page joins have been checked against the page images. The reading text joins the divided words and catchwords once, without duplication:
+
+1. Page 5 → 6: `e-` + `very` → `every Passenger`.
+2. Page 6 → 7: `It is` + `true` → `It is true`.
+3. Page 7 → 8: `Wo-` + `men` → `Women`.
+4. Page 8 → 9: catchword `I shall` → `I shall now`.
+5. Page 9 → 10: catchword `good` → `good Boiled`.
+6. Page 10 → 11: catchword `four` → `four Dishes`.
+7. Page 11 → 12: catchword `and` → `and Service`.
+8. Page 12 → 13: catchword `Court,` → `Court, in Joints`.
+9. Page 13 → 14: catchword `For` → `For First`.
+10. Page 14 → 15: catchword `Fifthly,` → `Fifthly, This Food`.
+11. Page 15 → 16: `Improve-` + `ment` → `Improvement`.
+12. Page 16 → 17: catchword `Of` → `Of utterly rejecting`.
+13. Page 17 → 18: `Trou-` + `ble` → `Trouble`.
+14. Page 18 → 19: `a-` + `voided` → `avoided`.
+
+### Small-cap evidence and production instruction
+
+The original uses small capitals for `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `ENGLAND`. The manuscript retains these words in uppercase as source-preserving text tokens. The typeset edition must apply actual small-cap styling where shown in the original; uppercase characters alone are not typographic verification. The title-page display `A MODEST PROPOSAL`, its subtitle, the ornamental headpiece, the decorated initial on page 5, and the spaced `FINIS.` are production elements that must be preserved or deliberately redrawn.
+
+### Audit result and remaining acceptance work
+
+- Source comparison: all printed pages 5–19 visually inspected against the same identified 1729 scan.
+- Confirmed corrections: applied to the working manuscript and retrieved again from GitHub.
+- Page joins and catchwords: all fourteen joins reconciled; no catchword duplication in the continuous reading text.
+- Historical spellings: retained where confirmed, including `Substract`, `it's Dam`, `crucifyed`, `accidently`, `Barrell'd` and `cou'd`.
+- Italics: additional missed and over-broad spans corrected; a final source-to-markup verification remains necessary.
+- Small capitals: source words identified; actual small-cap styling remains a typesetting requirement.
+- Paragraph boundaries: retained as printed; no page break has been treated as a paragraph break.
+
+**The page-by-page source comparison pass is complete, but editorial acceptance is not.** The next check must independently verify the corrected manuscript against the register and source, including all punctuation and italic boundaries, before typesetting. No PDF has yet been approved or proofed.
+
+**WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.**
