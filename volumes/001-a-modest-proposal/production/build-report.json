@@ -1,0 +1,21 @@
+{
+  "page_count": 16,
+  "page_size": "311.81 x 504.57 pts (110 x 178 mm)",
+  "all_fonts_embedded": true,
+  "essay_word_count": 3393,
+  "pdf_word_count": 3393,
+  "word_sequence_matches_manuscript": true,
+  "punctuation_sequence_matches_ignoring_line_end_hyphenation": true,
+  "small_caps_marked": {
+    "Ireland": true,
+    "Laplanders": true,
+    "Topinamboo": true,
+    "England": true
+  },
+  "edition_note_heading_once": true,
+  "overfull_hbox_count": 0,
+  "missing_character_count": 0,
+  "pdf_bytes": 1165161,
+  "pdf_sha256": "805aca464fa35c34aaa0f00e0fa9c789eb02d5cec622215a0a9563720010f544",
+  "packaging_status": "PDF and selected source assets remain in Merrin production worktree; binary transfer pending host reconnection."
+}
