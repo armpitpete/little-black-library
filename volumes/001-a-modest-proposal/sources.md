@@ -51,8 +51,8 @@ The record identifies the 1729 imprint, Sarah Harding, Jonathan Swift, ESTC numb
 ## Verification record
 
 - The supplied University of Virginia PDF and EPUB are internally consistent copies of one transcription, not independent confirmation of the original printing.
-- The original 1729 scan was visually compared with the manuscript across all essay pages 5–19.
-- All 14 page transitions were checked for line-end divisions, catchwords, omissions and accidental paragraph breaks.
+- An initial visual comparison of the original 1729 scan and manuscript was recorded for pages 5–19. A subsequent review found unresolved textual and typographic defects; this initial comparison is not final verification or acceptance.
+- Fourteen page transitions were initially recorded. All joins must be rechecked during the reopened corrective audit before acceptance.
 - The page 11 reading is visually confirmed as **“flea the Carcass”**. The earlier OCR uncertainty about “stay” or “flay” is closed.
 - The page 10 reading is **“Begger's Child”** (with an e), not “Beggar's Child”. The earlier editorial entry was incorrect and has been superseded.
 - The page 16 reading **“Yearly Child”** is retained exactly as printed.
