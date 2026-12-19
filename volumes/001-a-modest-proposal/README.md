@@ -10,7 +10,7 @@ The first volume is the pilot for the collection's editorial, design, printing a
 
 ## Current status
 
-**Continuous textual collation of printed pages 5–19 completed. Final editorial acceptance pending. Not for printing.**
+**Working collation recorded; wider corrective audit reopened. Not accepted and not ready for printing.**
 
 | Stage | Status |
 |---|---|
@@ -18,11 +18,11 @@ The first volume is the pilot for the collection's editorial, design, printing a
 | Transcribe complete UVA text into manuscript | Complete |
 | Compare supplied UVA PDF and EPUB | Complete; same transcription |
 | Inspect original 1729 scan | Complete |
-| Compare every paragraph on pages 5–19 | Complete; see editorial register |
-| Check page transitions and paragraph boundaries | Complete; 14 transitions recorded |
+| Initial comparison of pages 5–19 | Recorded; wider corrective audit reopened |
+| Initial page-transition review | 14 joins recorded; source recheck still required |
 | Apply scan-supported textual corrections | Complete; see manuscript and register |
-| Final magnified check of uncertain readings | Outstanding |
-| Final italic and small-cap proof | Outstanding |
+| Full source-based corrective audit, including magnified readings | Outstanding |
+| Complete italic and small-cap source proof | Outstanding |
 | Approve reader's text | Pending user acceptance |
 | Write introduction and end notes | Outstanding |
 | Check rights and image attribution | Outstanding |
