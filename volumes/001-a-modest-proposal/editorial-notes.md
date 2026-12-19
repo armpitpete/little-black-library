@@ -347,3 +347,10 @@ Manuscript commit: `2e06793a4ad7535715df2c1f6fd990d778ab46f9`. Source: printed p
 The fresh page 8 image shows the entire phrase `so renowned for the quickest proficiency in that Art` in italics. The current manuscript had italicised only `the quickest proficiency in that Art`, leaving `so renowned for` in roman. The full phrase is now italicised.
 
 Manuscript commit: `71eaa8d2a1afbb32531ff1d9bcd5d6fb544d8b3e`. Source: printed page 8, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
+
+
+### Page 7 — missed italic span restored — 19 December 2026
+
+The fresh page 7 image shows `just dropt from it's Dam` in italics. This phrase was not italicised in the current manuscript. It has now been restored. The other visible italic spans in the checked passage — `Scraps`, `Parents`, `Parish`, `wanting Food and Raiment`, `voluntary Abortions`, `Women murdering their Bastard Children`, `poor innocent Babes` and `the present Distresses of the Kingdom` — were compared with the current markup.
+
+Manuscript commit: `385f16ff68c9dbff942dbefc145a71a88a6d83ac`. Source: printed page 7, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
