@@ -42,6 +42,7 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
 | 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |
 | 16 | `Brevity:` | Restored the printed colon rather than a full stop. |
+| 18 | `disobliging ENGLAND:` | Restored the printed colon after `ENGLAND`; the manuscript previously had a full stop. |
 | 19 | Semicolons after `Heart`, `Trade`, `through` and `Sustenance`; `FINIS.` | Restored the punctuation visible in the original scan; preserved the closing printer's end mark. |
 
 The manuscript now uses Markdown italics for clearly confirmed emphases. Uppercase `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `ENGLAND` represent the scan's small capitals; the final design should use actual small-cap styling.
@@ -72,7 +73,7 @@ Paragraph boundaries follow the printed paragraphs. Page transitions and catchwo
 ## Remaining uncertainties and acceptance checks
 
 1. **Page 7 — `Substract`: CLOSED.** The 180-DPI original page image clearly reads `Substract`; retain this historical printed spelling, not `Subtract`.
-2. **Page 7 — `it's Dam`:** the original page image visibly prints `it's Dam`. The manuscript has been corrected from `its Dam` to `it's Dam`; the earlier uncertainty is closed.
+2. **Page 7 — `it's Dam`: CLOSED.** the original page image visibly prints `it's Dam`. The manuscript has been corrected from `its Dam` to `it's Dam`; the earlier uncertainty is closed.
 3. **Page 5 — `Cabbin-Doors`:** the original page image reads `Cabbin-Doors`. The existing manuscript spelling is retained; confirm once more in the final print-size proof.
 4. **Typography:** the confirmed italic spans are marked in Markdown. The final typeset proof must still be compared against the scan for every italic span and the exact small-cap treatment.
 5. **Rights:** the underlying 1729 work is public domain, but the reuse terms and attribution for the digitised scan must be checked separately before publication.
