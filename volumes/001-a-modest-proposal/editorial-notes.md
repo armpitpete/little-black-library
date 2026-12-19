@@ -453,3 +453,24 @@ Two further source mismatches were found on printed page 15:
 - The original italicises `Mares`, not the preceding possessive `their`. The manuscript now leaves `their` roman and italicises `Mares` alone. `Sows` remains italic; `their Cows in Calf` remains roman.
 
 These corrections supersede the earlier page 15 note that described `their Mares` as an italic span.
+
+
+## Independent reconciliation of the 244 manuscript change groups — 19 December 2026
+
+A one-to-one ledger has been added at [`reconciliation-244.md`](reconciliation-244.md). It enumerates all 244 contiguous lexical/punctuation change groups between the original `main` manuscript and the original PR #1 working manuscript, with page assignment, original reading, initial collated reading, surrounding context and current disposition.
+
+**Disposition: 244/244 accounted for.** One change was rejected: the initial modernisation `Carcases` → `Carcasses` on page 15 was not supported by the 1729 printing. The source reads `Carcases`; the manuscript has been restored to `Carcases`. The other lexical, spelling, punctuation and capitalisation changes have been checked against their printed page images and are retained where supported.
+
+The ledger is a delta audit, not a substitute for a continuous proof of every unchanged word. A separate complete-text verification remains open. The OCR helper pass timed out after printed page 10 and is not treated as proof; source page images remain authoritative.
+
+### Additional formatting corrections found during independent verification
+
+- Page 5: `Streets`, `Roads` and `Cabbin-Doors` are three separate italic spans; `the` and `and` are roman.
+- Page 12: `how well so ever intended` is italic throughout.
+- Page 15: `Mares` alone is italic; `their` is roman. `Sows` is italic; `their Cows in Calf` is roman.
+
+These corrections are now in the working manuscript. They are outside the 244 lexical groups because the diff intentionally strips Markdown emphasis delimiters.
+
+### Acceptance status
+
+**Editorial acceptance remains pending.** The 244 lexical groups are accounted for, but the independent continuous proof of the complete corrected text, punctuation, all italic spans, small-cap instructions and paragraph/page transitions must still be completed before typesetting. No production PDF, printing or Volume 002 is authorised.
