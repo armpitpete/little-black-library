@@ -50,13 +50,13 @@ Some Persons of a desponding Spirit are in great concern about that vast Number 
 
 I have too long digressed, and therefore shall return to my Subject, I think the Advantages by the Proposal which I have made are obvious and many, as well as of the highest Importance.
 
-For First, as I have already observed, it would greatly lessen the *Number of Papists*, with whom we are Yearly over-run, being the principal Breeders of the Nation, as well as our most dangerous Enemies, and who stay at home on purpose with a Design to *deliver the Kingdom to the Pretender*, hoping to take their Advantage by the Absence of *so many good Protestants*, who have chosen rather to leave their Country, than stay at home, and pay *Tithes against their Conscience, to an Episcopal Curate*.
+For *First*, as I have already observed, it would greatly lessen the *Number of Papists*, with whom we are Yearly over-run, being the principal Breeders of the Nation, as well as our most dangerous Enemies, and who stay at home on purpose with a Design to *deliver the Kingdom to the Pretender*, hoping to take their Advantage by the Absence of *so many good Protestants*, who have chosen rather to leave their Country, than stay at home, and pay *Tithes against their Conscience, to an Episcopal Curate*.
 
-Secondly, the poorer Tenants will have something valuable of their own which by Law may be made lyable to Distress, and help to pay their Landlord's Rent, their Corn and Cattle being already seized, and *Money a Thing unknown*.
+*Secondly*, the poorer Tenants will have something valuable of their own which by Law may be made lyable to Distress, and help to pay their Landlord's Rent, their Corn and Cattle being already seized, and *Money a Thing unknown*.
 
-Thirdly, Whereas the Maintenance of an hundred thousand Children, from two Years old, and upwards, cannot be computed at less than Ten Shillings a piece per Annum, the Nation's Stock will be thereby encreased fifty thousand Pounds per Annum, besides the Profit of a new Dish, introduced to the Tables of all Gentlemen of Fortune in the Kingdom, who have any Refinement in Taste, and the Money will circulate among our Selves, the Goods being entirely of our own Growth and Manufacture.
+*Thirdly*, Whereas the Maintenance of an hundred thousand Children, from two Years old, and upwards, cannot be computed at less than Ten Shillings a piece *per Annum*, the Nation's Stock will be thereby encreased fifty thousand Pounds *per Annum*, besides the Profit of a new Dish, introduced to the Tables of all *Gentlemen of Fortune* in the Kingdom, who have any Refinement in Taste, and the Money will circulate among our Selves, the Goods being entirely of our own Growth and Manufacture.
 
-Fourthly, The constant Breeders, besides the gain of eight Shillings Ster. per Annum, by the Sale of their Children, will be rid of the Charge of maintaining them after the first Year.
+*Fourthly*, The constant Breeders, besides the gain of eight Shillings Ster. *per Annum*, by the Sale of their Children, will be rid of the Charge of maintaining them after the first Year.
 
 Fifthly, This Food would likewise bring great *Custom to Taverns*, where the Vintners will certainly be so prudent as to procure the best Receipts for dressing it to Perfection, and consequently have their Houses frequented by all the *fine Gentlemen*, who justly value themselves upon their Knowledge in good Eating, and a skilful Cook, who understands how to oblige his Guests, will contrive to make it *as expensive as they please*.
 
