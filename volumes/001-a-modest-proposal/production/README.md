@@ -29,4 +29,6 @@ Run `python3 build_volume_001.py` from this directory. Required tools are Pandoc
 
 This is a single-page reading proof with a front-cover concept, not a printer-imposed file or final cover wrap. Spine width, back cover, bleed and printer-specific settings require measured binding specifications. No printing is authorised.
 
-The first visual review found no missing or clipped text in the reviewed pages. A final page-by-page proof pass and print-size inspection remain outstanding.
+The first visual review covered the full 16-page proof in page contact sheets and a closer inspection of the cover, title page and opening. No obvious clipping or missing page furniture was seen. A final print-size page-by-page proof remains outstanding.
+
+**Packaging status:** the build script, edition note, rights record and inspection record are committed. The first proof PDF and four source ornament assets are currently in the isolated production worktree on Merrin; the Merrin SentinelX connection dropped before those binary files could be transferred into this branch. Do not treat the repository as a complete reproducible package until the assets and PDF are committed.
