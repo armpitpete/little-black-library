@@ -301,7 +301,7 @@ On page 19, the punctuation immediately after `Heart` in `I profess in the Since
 
 ### Status and acceptance
 
-The latest corrections have been committed and the current manuscript has been fetched again from the working branch. The source-based comparison has materially improved, but this is not a proof that every character and punctuation mark across all fifteen pages has been independently checked twice. The page 19 punctuation mark above remains open, and the complete line-by-line audit and full typographic proof are not accepted as finished.
+The latest corrections have been committed and the current manuscript has been fetched again from the working branch. The source-based comparison has materially improved, but this is not a proof that every character and punctuation mark across all fifteen pages has been independently checked twice. The page 19 punctuation mark has since been resolved and corrected as recorded in the closure entry below. The complete line-by-line audit and full typographic proof are not accepted as finished.
 
 **WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.** Keep PR #1 as draft. No merge, print authorisation or Volume 002.
 
