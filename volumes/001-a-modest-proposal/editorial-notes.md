@@ -295,7 +295,7 @@ Manuscript commits for this pass:
 - **Pages 16–19:** the page images confirm `Carcases` on page 16, the list punctuation and wording corrected above, the continuation `Trou-` + `ble` as `Trouble`, and `a-` + `voided` as `avoided`. The catchword `Of` at the foot of page 16 begins the next sentence on page 17 and is included once.
 - The closing paragraph on page 19 and the printer's `FINIS.` are present in the working manuscript. The title-page display on printed page 5 remains separate from the continuous essay text and must be included in production design.
 
-### One punctuation item still requiring a definitive magnified reading
+### Page 19 punctuation reading — resolved
 
 On page 19, the punctuation immediately after `Heart` in `I profess in the Sincerity of my Heart; that I` was resolved by a 500-DPI crop rendered directly from the preserved original PDF. The printed mark is a semicolon, not a comma. The manuscript was corrected accordingly. Crop SHA-256: `d7c14b9249e04e2cfb0868d0bd17a2683d45a9b977a36dcb4c25d5c50f75c176`.
 
