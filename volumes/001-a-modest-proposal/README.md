@@ -10,17 +10,18 @@ The first volume is the prototype for the collection's editorial, design, printi
 
 ## Current status
 
-**Text comparison in progress — not yet verified against the 1729 printing.**
+**Original scan inspected; full text verification still in progress.**
 
 | Stage | Status |
 |---|---|
 | Identify working sources | Complete |
 | Compare supplied UVA PDF and EPUB | Complete; same transcription |
-| Compare with independent text | Initial comparison complete |
-| Check disputed readings against 1729 pages | Outstanding |
-| Verify complete reading text | Outstanding |
+| Inspect original 1729 scan | Complete |
+| Check five disputed readings against original | Complete |
+| Verify complete text line by line | Outstanding |
 | Prepare reading manuscript | Outstanding |
 | Write introduction and end notes | Outstanding |
+| Check rights and attribution for text and images | Outstanding |
 | Design pocket-book layout | Outstanding |
 | Print and hand-bind | Outstanding |
 | Inspect and record finished edition | Outstanding |
@@ -30,8 +31,10 @@ The first volume is the prototype for the collection's editorial, design, printi
 - Follow the Little Black Library's reader-first, historically informed editorial approach.
 - Preserve Swift's meaning, voice and satirical intent.
 - Retain historical language where it remains understandable.
-- Correct clear source errors only when reliable evidence supports the intended reading.
-- Record significant corrections and explain useful historical context on one page at the end.
+- Correct clear transcription errors using the original printing as evidence.
+- Explain useful historical context and significant editorial changes on one page at the end.
+- Consider using selected original 1729 decorative elements, subject to checking scan reuse terms and print quality.
+- Give the new edition its own clear, readable pocket-book design.
 - Do not describe the text as verified until the complete comparison is finished.
 
 ## Completion
