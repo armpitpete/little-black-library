@@ -443,3 +443,13 @@ The original page 12 image shows the complete closing phrase `how well so ever i
 ### Independent italic-boundary correction — page 5 — 19 December 2026
 
 The original page 5 image shows `Streets`, `Roads` and `Cabbin-Doors` in italics, while the connecting words `the` and `and` are roman. The working manuscript had incorrectly italicised the whole phrase. It has been corrected to three separate italic spans. This is another formatting omission not made explicit in the earlier correction register.
+
+
+### Independent spelling and italic-boundary corrections — page 15 — 19 December 2026
+
+Two further source mismatches were found on printed page 15:
+
+- The original reads `Carcases`, not `Carcasses`. The manuscript's modernised spelling has been reverted to the historical printed form.
+- The original italicises `Mares`, not the preceding possessive `their`. The manuscript now leaves `their` roman and italicises `Mares` alone. `Sows` remains italic; `their Cows in Calf` remains roman.
+
+These corrections supersede the earlier page 15 note that described `their Mares` as an italic span.
