@@ -32,7 +32,7 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country` | Restored printed spelling, capitals and punctuation; removed line-division hyphenation in `livelyhood`. |
 | 6 | `is, in the present deplorable state of the Kingdom,`; `common-wealth would`; `professed Beggers` | Restored commas, removed an inserted comma, and retained the printed `Beggers` spelling. |
 | 7–8 | `Solar a Year`; `Livelyhood`; `Children die`; `...provided for, which...` | Restored word order, spelling, punctuation and paragraph continuity. `Substract` is retained provisionally pending magnified confirmation. |
-| 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust` | Corrected transcription errors and retained the printed historical forms. |
+| 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust`; no comma after `may` in `may at a year Old`; italic `London`, `Sheep, black Cattle, or Swine`, and `one Male` | Corrected transcription errors, removed the unsupported comma after `may`, restored confirmed italic spans and retained the printed historical forms. |
 | 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included,` | Corrected spelling, number, punctuation and original spelling of `Begger's`. The earlier register entry `Beggar's Child` was wrong and is superseded. |
 | 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
 | 12–13 | `Sallmanaazor`; `how well soever intended`; `younger Labourers`; `pine away for want` | Retained the printed name and restored exact wording. |
@@ -147,3 +147,15 @@ The original PDF was accessed through the authorised read-only SentinelX path. I
 The page 5–6 markup repair is commit `6d2ebec9d0cd68c59aba42687bbd25a110e3423e`. The page 7 manuscript correction is commit `b000ad83449d1786452f4fbfb8b5848e1386511d`.
 
 **Scope limitation:** this fresh visual audit has not yet completed pages 9–19, nor independently rechecked every italic span, small-cap word or page join. Earlier broad claims of complete collation and complete page-transition verification are not accepted as proof. Those checks remain open until re-performed and recorded page by page.
+
+
+### Page 9 — fresh visual comparison
+
+The original page 9 image was inspected against the current manuscript. Confirmed corrections made:
+
+- Removed the manuscript comma in `may, at a year Old`; the printed reading is `may at a year Old`.
+- Restored italics for `London`, `Sheep, black Cattle, or Swine` and `one Male`, which were present in the original but missing from the Markdown markup.
+- Existing italic spans `American`, `Stewed, Roasted, Baked, or Boiled`, `Fricasie, or a Ragoust`, `publick consideration`, `a Circumstance not much regarded by our Savages`, `four Females` and `Persons of Quality and Fortune` were checked against the page image.
+- The printed catchword `good` at the foot of page 9 joins to `good Boiled` on page 10; the catchword must not be duplicated in the continuous text.
+
+Manuscript correction commit: `55747edb8c19786058967ad51ce4b321b81afada`.
