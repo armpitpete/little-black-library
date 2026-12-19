@@ -10,12 +10,15 @@ The first volume is the prototype for the collection's editorial, design, printi
 
 ## Current status
 
-**In progress — not yet verified or print-ready.**
+**Text comparison in progress — not yet verified against the 1729 printing.**
 
 | Stage | Status |
 |---|---|
-| Identify source texts | In progress |
-| Verify complete text | Outstanding |
+| Identify working sources | Complete |
+| Compare supplied UVA PDF and EPUB | Complete; same transcription |
+| Compare with independent text | Initial comparison complete |
+| Check disputed readings against 1729 pages | Outstanding |
+| Verify complete reading text | Outstanding |
 | Prepare reading manuscript | Outstanding |
 | Write introduction and end notes | Outstanding |
 | Design pocket-book layout | Outstanding |
