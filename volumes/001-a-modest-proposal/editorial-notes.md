@@ -1,64 +1,82 @@
 # Volume 001 — Editorial Notes
 
-This register records significant textual decisions and material needed for the explanatory page at the end of the book.
+This register records the continuous collation of the essay against the original 1729 printing, the decisions applied to the reading text, and the remaining acceptance checks.
 
 ## Editorial approach
 
 - Preserve the author's meaning, voice and character.
-- Retain historical language where its meaning is clear.
-- Correct demonstrable transcription errors only when the original page supports the correction.
+- Retain historical spelling, capitalisation and punctuation where the scan supports it.
+- Correct transcription errors only when the original printed page supports the correction.
+- Normalize long-s to ordinary **s** in the reading text; this is a typographic normalization, not a spelling change.
+- Remove line-end hyphens where they merely divide a word across lines; retain printed compounds such as `Land-lords`.
+- Preserve paragraph structure. A page break or printer's catchword is not a new paragraph.
 - Do not guess when a reading is uncertain.
-- Avoid interrupting the main text with footnotes.
-- Explain useful historical context and significant editorial changes on one page at the end.
+- Keep explanatory material out of the main text; use one concise end page.
 
-## Visually confirmed differences against the supplied 1729 scan
+## Collation status — 19 December 2026
 
-| Scan page | Previous manuscript reading | Printed reading | Action |
-|---:|---|---|---|
-| 7 | “for a Solar year” | “for Solar a Year” | Corrected word order and original capitalisation |
-| 8 | “Lively-hood” | “Livelyhood” (the page 6 line-end hyphen is typographic line division) | Removed internal hyphen |
-| 9 | “Boyled” | “Boiled” | Corrected spelling |
-| 9 | “Mrriage” | “Marriage” | Corrected transcription error |
-| 10 | “Beggars Child” | “Beggar’s Child” | Restored possessive apostrophe |
-| 11 | “stay the Carcass” | “flea the Carcass” | Corrected transcription error; retain historical verb “flea” |
-| 12 | “Sallmanaazor” | “Sallmanaazor” | Retain exact printed spelling |
-| 13 | “degressed” | “digressed” | Corrected transcription error |
-| 14 | “seazed” | “seized” | Corrected spelling; long-s typeform is not an f |
-| 16 | “Yearling Child” | “Yearly Child” | Corrected to exact printed reading; unusual wording retained pending scholarly note |
-| 16 | “and was indeed one principal design” | “and ’twas indeed one principal Design” | Restored contraction and capitalisation |
-| 17 | “glympse of hope” | “Glimpse of Hope” | Corrected spelling and capitalisation |
-| 17 | “put them into practice” | “put them in Practice” | Restored printed wording |
-| 18 | “disoblinging” | “disobliging” | Corrected transcription error |
-| 18 | “Sterl.” | “Ster.” | Restored printed abbreviation |
-| 19 | “I Profess” | “I profess” | Restored printed capitalisation |
+**Continuous textual collation of printed pages 5–19 completed.** The manuscript has been corrected against the supplied original 1729 scan. Final editorial acceptance remains pending. The volume is **not approved for printing**, and Volume 002 must not begin.
 
-The listed changes have been applied to `manuscript.md`. The scan's long-s glyph is represented as ordinary modern “s” in the reading text; this is a typographic normalisation, not a spelling change.
+Primary witness used:
 
-## Coverage and limitations
+- Local source on Merrin: `I:\ORDER\GitHub\little-black-library\volumes\001-a-modest-proposal\sources\Jonathan Swift, “A Modest Proposal for preventing the children of poor people from being a burthen to their parents or country, and for making them beneficial to the publick..pdf`
+- SHA-256: `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`
+- 20 scanned pages; essay text occupies printed pages 5–19.
 
-The essay-bearing scan pages 5–19 have now all been visually opened at page level. This is a preliminary visual pass, not a certified line-by-line collation. In particular:
+The University of Virginia PDF and EPUB are one transcription, not independent witnesses. OCR was used only to locate possible differences; the page images remain authoritative.
 
-- Page 5–6 opening paragraph needs detailed punctuation, capitalisation and wording comparison.
-- Pages 7–19 still need a continuous line-by-line check against the manuscript.
-- Page 14 has possible further capitalisation and punctuation differences.
-- Page 16 “Yearly Child” is the printed reading but is unusual; retain it for now and explain only if a reliable scholarly source supports an interpretation.
-- Page 19 needs final punctuation and capitalisation comparison.
-- Paragraph breaks and any omissions must be checked across all page joins.
+## Material corrections applied
 
-## Historical spelling and typography
+| Page(s) | Printed reading / decision | Editorial action |
+|---:|---|---|
+| 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country` | Restored printed spelling, capitals and punctuation; removed line-division hyphenation in `livelyhood`. |
+| 6 | `is, in the present deplorable state of the Kingdom,`; `common-wealth would`; `professed Beggers` | Restored commas, removed an inserted comma, and retained the printed `Beggers` spelling. |
+| 7–8 | `Solar a Year`; `Livelyhood`; `Children die`; `...provided for, which...` | Restored word order, spelling, punctuation and paragraph continuity. `Substract` is retained provisionally pending magnified confirmation. |
+| 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust` | Corrected transcription errors and retained the printed historical forms. |
+| 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included,` | Corrected spelling, number, punctuation and original spelling of `Begger's`. The earlier register entry `Beggar's Child` was wrong and is superseded. |
+| 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
+| 12–13 | `Sallmanaazor`; `how well soever intended`; `younger Labourers`; `pine away for want` | Retained the printed name and restored exact wording. |
+| 14 | `Tithes`; `Maintenance`; `lyable to Distress`; `Money a Thing unknown` | Corrected spelling, removed an inserted article and restored capitals. |
+| 15–16 | `Yearly Child`; `Barrel'd Beef`; `merry Meetings`; `Carcases` on page 16 | Corrected `Yearling`; restored punctuation and capitals; retained the page-specific spelling `Carcases`. |
+| 16–17 | `and ’twas indeed`; `Glimpse of Hope`; `put them in Practice` | Restored the contraction and printed wording/capitalisation. Small-cap words are represented in uppercase in the text. |
+| 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
+| 19 | Final paragraph punctuation and capitalisation; `FINIS.` | Restored the closing paragraph and the printer's end mark. |
 
-Do not modernise spelling automatically. The original printing uses historical forms and typographic conventions, including long-s, italics, small capitals and line-end hyphenation. Do not transfer line-end hyphens into the reflowed text unless they are part of the word. Preserve original paragraph structure where it can be established from the printed page.
+The manuscript now uses Markdown italics for clearly confirmed emphases. Uppercase `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `ENGLAND` represent the scan's small capitals; the final design should use actual small-cap styling.
 
-## Decision record
+## Page transitions and paragraph boundaries
 
-For every further intervention, record:
-- The scan page.
-- The UVA reading.
-- The exact reading visible in the 1729 printing.
-- The reading used in the Little Black Library edition.
-- Classification (OCR error, transcription error, original printing, spelling variation, typographic line division or readability change).
-- Whether it needs to appear on the explanatory page.
+All 14 transitions from page 5 to page 19 were checked. Catchwords are not duplicated in the continuous text, and line-end hyphens are not carried into words where they only indicate line division.
+
+| Transition | Printed join checked | Continuous reading |
+|---|---|---|
+| 5 → 6 | `e-` / catchword `very` / `very Passenger` | `every Passenger` once |
+| 6 → 7 | `It is` / `true` | `It is true` |
+| 7 → 8 | `Wo-` / `men` | `Women` |
+| 8 → 9 | Catchword `I shall` | `I shall now...` once |
+| 9 → 10 | Catchword `good` | `...very good Boiled...` once |
+| 10 → 11 | Catchword `four` | `...will make four Dishes...` once |
+| 11 → 12 | Catchword `and` | `Work and Service` once |
+| 12 → 13 | Catchword `Court,` | `Court, in Joints...` once |
+| 13 → 14 | Catchword `For` | `For First...` once |
+| 14 → 15 | Catchword `Fifthly,` | `Fifthly, This Food...` once |
+| 15 → 16 | `Improve-` / `ment` | `Improvement` |
+| 16 → 17 | Catchword `Of` | `Of utterly rejecting...` once |
+| 17 → 18 | `Trou-` / `ble` | `Trouble` |
+| 18 → 19 | `a-` / `voided` | `avoided` |
+
+Paragraph boundaries follow the printed paragraphs. Page transitions and catchwords have not been turned into paragraph breaks.
+
+## Remaining uncertainties and acceptance checks
+
+1. **Page 7 — `Substract`:** retained as the apparent printed spelling, but the letter sequence needs one final magnified check before acceptance.
+2. **Page 7 — `its Dam`:** retained as `its`; the small mark after `it` is not clear enough in the available page rendering to justify adding an apostrophe.
+3. **Page 5 — `Cabbin-Doors`:** retained as read from the scan; confirm the middle vowel against a magnified proof.
+4. **Typography:** the confirmed italic spans are marked in Markdown. The final typeset proof must still be compared against the scan for every italic span and the exact small-cap treatment.
+5. **Rights:** the underlying 1729 work is public domain, but the reuse terms and attribution for the digitised scan must be checked separately before publication.
+
+These are explicit acceptance checks, not permission to guess. No printing approval is given. Do not start Volume 002 until the remaining checks are closed and the user accepts Volume 001.
 
 ## Explanatory page
 
-Prepare one concise page after the complete text has been verified. Include only explanations that materially help the reader or disclose significant editorial changes.
+Prepare one concise page only after acceptance. Include useful historical context and significant editorial decisions, not routine punctuation or capitalisation changes.
