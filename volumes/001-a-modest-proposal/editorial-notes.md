@@ -42,6 +42,7 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
 | 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |
 | 16 | `Brevity:` | Restored the printed colon rather than a full stop. |
+| 12 | `how well so ever intended` | Restored the complete italic phrase visible at the foot of printed page 12; the manuscript previously left it roman. |
 | 18 | `disobliging ENGLAND:` | Restored the printed colon after `ENGLAND`; the manuscript previously had a full stop. |
 | 19 | Semicolons after `Heart`, `Trade`, `through` and `Sustenance`; `FINIS.` | Restored the punctuation visible in the original scan; preserved the closing printer's end mark. |
 
@@ -432,3 +433,8 @@ The current manuscript was compared with the original manuscript on `main` using
 The independent verification also found the additional page 18 colon after `ENGLAND`, now corrected and recorded above. The working manuscript and editorial register were retrieved again from the branch after the correction. The page 18 correction does not close the wider delta-reconciliation requirement.
 
 **Verification gate remains OPEN.** Do not begin typesetting, merge PR #1, authorise printing or begin Volume 002.
+
+
+### Independent italic-span correction — page 12 — 19 December 2026
+
+The original page 12 image shows the complete closing phrase `how well so ever intended` in italic type. The working manuscript had this phrase in roman type. The complete phrase has now been italicised. This is an additional omission not captured by the earlier register's wording-only note for the same passage.
