@@ -35,9 +35,9 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust`; no comma after `may` in `may at a year Old`; italic `London`, `Sheep, black Cattle, or Swine`, and `one Male` | Corrected transcription errors, removed the unsupported comma after `may`, restored confirmed italic spans and retained the printed historical forms. |
 | 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included`; no comma after `Parents` or `said`; italic `Winter` | Corrected spelling and number; removed two commas absent from the printing; restored the italic `Winter`; retained the printed spelling `Begger's`. |
 | 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
-| 12–13 | `Sallmanaazor`; `how well soever intended`; `younger Labourers`; `pine away for want` | Retained the printed name and restored exact wording. |
+| 11–13 | `parts of it; and Butchers`; `Practice; (although...)`; `how well so ever intended`; `crucifyed`; `accidently` | Corrected punctuation and restored the original printed spellings `crucifyed` and `accidently`; preserved the two-word reading `so ever`. |
 | 14 | `Tithes`; `Maintenance`; `lyable to Distress`; `Money a Thing unknown` | Corrected spelling, removed an inserted article and restored capitals. |
-| 15–16 | `Yearly Child`; `Barrel'd Beef`; `merry Meetings`; `Carcases` on page 16 | Corrected `Yearling`; restored punctuation and capitals; retained the page-specific spelling `Carcases`. |
+| 15–16 | `Yearly Child`; `Barrell'd Beef` on page 15; `Carcases` on page 16; `merry Meetings` | Corrected `Yearling`; restored the printed double-l spelling `Barrell'd`; retained the page-specific spelling `Carcases` on page 16. |
 | 16–17 | `and ’twas indeed`; `Glimpse of Hope`; `put them in Practice` | Restored the contraction and printed wording/capitalisation. Small-cap words are represented in uppercase in the text. |
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
 | 19 | Final paragraph punctuation and capitalisation; `FINIS.` | Restored the closing paragraph and the printer's end mark. |
@@ -251,3 +251,19 @@ The current manuscript's Markdown emphasis markers are balanced (224 asterisks; 
 The page images have been reviewed visually and several line-level corrections have been applied. **The exhaustive word-and-punctuation collation across every line of pages 5–19 is still not complete.** In particular, pages 11–19 still require a separate punctuation/wording pass beyond the visual and typographic review. Do not describe the manuscript as fully collated.
 
 **Status: WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.**
+
+
+### Further word-and-punctuation corrections — pages 11–15
+
+Direct comparison of the page images with the current manuscript identified additional source mismatches:
+
+- Page 11: changed the comma after `parts of it` to the printed semicolon, and changed the semicolon after `will not be wanting` to the printed comma.
+- Page 12: changed the comma after `such a Practice` to the printed semicolon; restored the two-word printed form `so ever` in `how well so ever intended`; restored the historical spelling `crucifyed` rather than `crucified`.
+- Page 13: restored the printed spelling `accidently` rather than `accidentally`.
+- Page 15: restored the printed spelling `Barrell'd Beef` (double `l`) rather than `Barrel'd Beef`.
+
+Manuscript correction commits:
+- Pages 11–12 punctuation and wording: `94d7689311154e8e96b339c72fc4634918dd90c8`.
+- Pages 12, 13 and 15 spellings: `513e7448614f871e00c74d7ea175b79747eb9d72`.
+
+These corrections demonstrate that the prior visual pass did not amount to exhaustive collation. The remaining pages and all punctuation must continue to be checked directly against the original, not inferred from the previous register.
