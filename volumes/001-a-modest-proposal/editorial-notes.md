@@ -77,6 +77,48 @@ Paragraph boundaries follow the printed paragraphs. Page transitions and catchwo
 
 These are explicit acceptance checks, not permission to guess. No printing approval is given. Do not start Volume 002 until the remaining checks are closed and the user accepts Volume 001.
 
+## Corrective review — 19 December 2026
+
+A subsequent review of the current branch found that the earlier statement that the manuscript had passed final manuscript checks was too strong. The branch is a working collation, not an accepted text. The following defects were found and must be treated as open editorial work.
+
+### Corrections made during this review
+
+- Replaced the obsolete opening description, which still described the file as an uncorrected University of Virginia transcription, with an accurate working-reading-text description.
+- Replaced unintended bold Markdown emphasis with italics where the prior review had already identified the spans as typographic emphasis.
+- Repaired the nested emphasis around “Summer Boots for fine Gentlemen” and the nested phrase “the Inhabitants of TOPINAMBOO”.
+- Kept the author/date line in bold as document metadata, not text from the 1729 essay.
+
+These are markup and description repairs. They do not certify that the corresponding italic spans match the scan.
+
+### Wider textual audit — still open
+
+The current manuscript contains punctuation and wording decisions that have not been independently rechecked against magnified page images. Examples identified for direct source comparison include:
+
+- “a grave Author an eminent French Physician”;
+- “the Number of Popish Infants, is”;
+- “the Author or Authors, will be pleased”;
+- “two Millions of Pounds Ster. adding those”;
+- “adding those, who are Beggers”;
+- the punctuation and capitalisation in the long list of proposed remedies;
+- the clause “the Flesh being of too tender a Consistence”;
+- the treatment of sentence boundaries and commas throughout pages 5–19.
+
+These examples are audit flags, not instructions to change the text. Do not modernise Swift's punctuation or spelling by grammatical instinct. Confirm each reading against the 1729 page image and record the evidence.
+
+The earlier page-by-page correction table also contains claims that must be revalidated against the source, not accepted merely because they were entered in this register.
+
+### Restrictions and next permitted work
+
+The user has directed that Merrin/SentinelX must not be used before 23 December 2026. No SentinelX operation was performed in this corrective review. Until that date, work may be limited to reviewing and repairing the GitHub working branch and its documentation; scan-dependent decisions must remain open.
+
+On or after 23 December, resume with magnified source checks and a fresh line-by-line audit of all pages 5–19. Reconcile every manuscript intervention with the original scan. Then verify italics, small capitals, paragraph boundaries and all page joins against the actual images.
+
+### Acceptance decision
+
+**NOT ACCEPTED — NOT READY TO PRINT.**
+
+The three previously identified uncertain readings are not the complete outstanding list. The wider textual and typographic audit remains open. Rights review, typesetting, final PDF inspection and physical proofing are also outstanding. Keep PR #1 as a draft, do not merge, do not authorise printing, and do not begin Volume 002.
+
 ## Explanatory page
 
 Prepare one concise page only after acceptance. Include useful historical context and significant editorial decisions, not routine punctuation or capitalisation changes.
