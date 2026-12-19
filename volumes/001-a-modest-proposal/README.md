@@ -10,7 +10,7 @@ The first volume is the pilot for the collection's editorial, design, printing a
 
 ## Current status
 
-**Working collation recorded; wider corrective audit reopened. Not accepted and not ready for printing.**
+**Editorial manuscript accepted by the user on 19 December 2026. First typeset proof generated; final proof inspection remains outstanding. Not authorised for printing.**
 
 | Stage | Status |
 |---|---|
@@ -23,11 +23,11 @@ The first volume is the pilot for the collection's editorial, design, printing a
 | Apply scan-supported textual corrections | Complete; see manuscript and register |
 | Full source-based corrective audit, including magnified readings | Outstanding |
 | Complete italic and small-cap source proof | Outstanding |
-| Approve reader's text | Pending user acceptance |
+| Approve reader's text | Accepted by user, 19 December 2026 |
 | Write introduction and end notes | Outstanding |
 | Check rights and image attribution | Outstanding |
-| Design pocket-book layout | Outstanding |
-| Print and hand-bind | Blocked pending acceptance |
+| Design pocket-book layout | First 110 × 178 mm proof generated; review ongoing |
+| Print and hand-bind | Not authorised; awaiting final proof and separate approval |
 | Inspect and record finished edition | Outstanding |
 
 ## Working decisions
