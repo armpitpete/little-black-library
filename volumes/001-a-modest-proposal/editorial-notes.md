@@ -297,10 +297,17 @@ Manuscript commits for this pass:
 
 ### One punctuation item still requiring a definitive magnified reading
 
-On page 19, the punctuation immediately after `Heart` in `I profess in the Sincerity of my Heart ... that I` is visually ambiguous at the available page render. The current manuscript retains a comma, but this mark must be resolved from a magnified source crop before the text is declared fully collated. Do not change it by grammatical preference.
+On page 19, the punctuation immediately after `Heart` in `I profess in the Sincerity of my Heart; that I` was resolved by a 500-DPI crop rendered directly from the preserved original PDF. The printed mark is a semicolon, not a comma. The manuscript was corrected accordingly. Crop SHA-256: `d7c14b9249e04e2cfb0868d0bd17a2683d45a9b977a36dcb4c25d5c50f75c176`.
 
 ### Status and acceptance
 
 The latest corrections have been committed and the current manuscript has been fetched again from the working branch. The source-based comparison has materially improved, but this is not a proof that every character and punctuation mark across all fifteen pages has been independently checked twice. The page 19 punctuation mark above remains open, and the complete line-by-line audit and full typographic proof are not accepted as finished.
 
 **WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.** Keep PR #1 as draft. No merge, print authorisation or Volume 002.
+
+
+### Page 19 punctuation closure — 19 December 2026
+
+The final punctuation uncertainty is closed. A 500-DPI crop was rendered directly from printed page 19 of the preserved original PDF (source SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`). The glyph after `Heart` is a semicolon. The manuscript now reads `I profess in the Sincerity of my Heart; that I`. The crop was inspected visually; no grammatical inference was used.
+
+The temporary crop was created only for inspection and is not part of the publication source set.
