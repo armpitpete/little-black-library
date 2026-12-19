@@ -13,22 +13,35 @@ Use the Little Black Library reader-first standard:
 - Avoid interrupting the main text with footnotes.
 - Explain useful historical context and significant editorial changes on one page at the end.
 
-## Readings requiring verification
+## Full-text comparison
 
-| Source reading | Proposed reading or explanation | Current status |
+The supplied University of Virginia PDF and EPUB contain the same transcription. They are not independent witnesses.
+
+Comparison with Project Gutenberg identifies the following readings. Gutenberg often modernises spelling, so its version is evidence of a variant reading, not proof of the original 1729 wording.
+
+| University of Virginia reading | Gutenberg / comparison reading | Assessment |
 |---|---|---|
-| Mrriage | Marriage | Strong contextual reading; check original 1729 page before final classification |
-| degressed | Possibly digressed in context | Historical usage and original printing require checking |
-| disoblinging | Disobliging in context | Retain provisionally; check original printing |
-| Sallmanaazor | Historical reference associated with George Psalmanazar | Retain provisionally; verify spelling and reference |
- 
-These are investigation notes, not final corrections. Do not silently apply them to the manuscript.
+| Mrriage | marriage | Intended word is clear; inspect 1729 page before classifying the source error |
+| degressed | digressed | Context strongly suggests “digressed”; inspect original |
+| disoblinging | disobliging | Intended meaning is clear; inspect original |
+| stay the Carcass | flay the carcass | Strong candidate for a transcription or printing error: the following words refer to the skin being dressed. Inspect original page |
+| Sallmanaazor | Psalmanaazor | Historical name variant; do not normalise without checking the 1729 page and historical reference |
+
+## Other spelling differences
+
+The University of Virginia text retains forms such as `melancholly`, `lively-hood`, `Stroling`, `Substract`, `lyable`, `seazed`, `encreased`, `glympse` and `intailing`.
+
+Gutenberg often gives modernised forms. These differences must not automatically be treated as errors. Check the original printing and retain historical forms where they are authentic and readable.
+
+## Current editorial decisions
+
+No disputed reading has yet been approved as a correction to the 1729 text. The likely intended readings above are working hypotheses only.
 
 ## Decision record
 
 For each confirmed intervention, record:
-- The source reading.
-- The reading adopted.
+- The reading in the source transcription.
+- The reading used in the Little Black Library edition.
 - The classification (for example, OCR, transcription, printing error or readability change).
 - The evidence supporting the decision.
 - Whether it needs to appear on the explanatory page.
