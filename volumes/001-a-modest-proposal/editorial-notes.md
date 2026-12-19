@@ -15,7 +15,7 @@ This register records the continuous collation of the essay against the original
 
 ## Collation status — 19 December 2026
 
-**Continuous textual collation of printed pages 5–19 completed.** The manuscript has been corrected against the supplied original 1729 scan. Final editorial acceptance remains pending. The volume is **not approved for printing**, and Volume 002 must not begin.
+**Status: PARTIAL — fresh independent source audit in progress.** The earlier claim that continuous textual collation of pages 5–19 was complete is withdrawn. Earlier correction tables and page-join records are provisional until independently rechecked against the original page images. Final editorial acceptance remains pending. The volume is **not approved for printing**, and Volume 002 must not begin.
 
 Primary witness used:
 
@@ -70,8 +70,8 @@ Paragraph boundaries follow the printed paragraphs. Page transitions and catchwo
 ## Remaining uncertainties and acceptance checks
 
 1. **Page 7 — `Substract`:** retained as the apparent printed spelling, but the letter sequence needs one final magnified check before acceptance.
-2. **Page 7 — `its Dam`:** retained as `its`; the small mark after `it` is not clear enough in the available page rendering to justify adding an apostrophe.
-3. **Page 5 — `Cabbin-Doors`:** retained as read from the scan; confirm the middle vowel against a magnified proof.
+2. **Page 7 — `it's Dam`:** the original page image visibly prints `it's Dam`. The manuscript has been corrected from `its Dam` to `it's Dam`; the earlier uncertainty is closed.
+3. **Page 5 — `Cabbin-Doors`:** the original page image reads `Cabbin-Doors`. The existing manuscript spelling is retained; confirm once more in the final print-size proof.
 4. **Typography:** the confirmed italic spans are marked in Markdown. The final typeset proof must still be compared against the scan for every italic span and the exact small-cap treatment.
 5. **Rights:** the underlying 1729 work is public domain, but the reuse terms and attribution for the digitised scan must be checked separately before publication.
 
@@ -109,9 +109,9 @@ The earlier page-by-page correction table also contains claims that must be reva
 
 ### Restrictions and next permitted work
 
-The user has directed that Merrin/SentinelX must not be used before 23 December 2026. No SentinelX operation was performed in this corrective review. Until that date, work may be limited to reviewing and repairing the GitHub working branch and its documentation; scan-dependent decisions must remain open.
+The user subsequently withdrew the 23 December SentinelX restriction and authorised ongoing SentinelX use, subject to configured permissions. The original scan is now accessible through the existing read-only SentinelX path.
 
-On or after 23 December, resume with magnified source checks and a fresh line-by-line audit of all pages 5–19. Reconcile every manuscript intervention with the original scan. Then verify italics, small capitals, paragraph boundaries and all page joins against the actual images.
+Continue the fresh line-by-line audit of pages 5–19 now that read-only scan access is available. Reconcile every manuscript intervention with the original scan. Then verify italics, small capitals, paragraph boundaries and all page joins against the actual images.
 
 ### Acceptance decision
 
@@ -131,3 +131,19 @@ Prepare one concise page only after acceptance. Include useful historical contex
 | “from its Dam” | “from it's Dam” | Correct the manuscript to preserve the apostrophe visible in the original printing. | Original PDF, printed page 7 (PDF page 7); source SHA-256: 90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c. |
 
 This is a confirmed transcription correction, not a modernization. It does not close the wider collation of pages 5–19.
+
+
+## Fresh source audit update — 19 December 2026
+
+The original PDF was accessed through the authorised read-only SentinelX path. Its SHA-256 was returned as `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`, matching the preserved source manifest.
+
+### Pages visually inspected in this fresh pass
+
+- **Page 5:** the opening text and printed forms `Streets`, `Roads`, `Cabbin-Doors`, `Female Sex`, `Children` and `Rags` were checked. The manuscript's wording, capitals and punctuation already match the visible reading. Markdown italics were restored for the clearly italicised spans `Streets, the Roads and Cabbin-Doors` and `Rags`.
+- **Page 6:** the continuation of the opening paragraph was checked. Markdown italics were restored for `Mothers`, `helpless Infants`, `Thieves`, `dear Native Country, to fight for the Pretender in Spain` and `Barbadoes`. The source line break divides `livelyhood`; the continuous text correctly removes the line-end hyphen.
+- **Page 7:** the source visibly reads `it's Dam`. The manuscript was corrected from `its Dam` to `it's Dam` and the decision is recorded above. The reading `Substract` still requires a final magnified character check.
+- **Page 8:** the page image was checked. It prints `Livelyhood` (without a hyphen) and `Children die`; the current manuscript already has these readings. The page's paragraph and punctuation sequence is consistent with the current manuscript in the inspected passage.
+
+The page 5–6 markup repair is commit `6d2ebec9d0cd68c59aba42687bbd25a110e3423e`. The page 7 manuscript correction is commit `b000ad83449d1786452f4fbfb8b5848e1386511d`.
+
+**Scope limitation:** this fresh visual audit has not yet completed pages 9–19, nor independently rechecked every italic span, small-cap word or page join. Earlier broad claims of complete collation and complete page-transition verification are not accepted as proof. Those checks remain open until re-performed and recorded page by page.
