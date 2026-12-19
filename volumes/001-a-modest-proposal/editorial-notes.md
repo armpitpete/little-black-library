@@ -267,3 +267,40 @@ Manuscript correction commits:
 - Pages 12, 13 and 15 spellings: `513e7448614f871e00c74d7ea175b79747eb9d72`.
 
 These corrections demonstrate that the prior visual pass did not amount to exhaustive collation. The remaining pages and all punctuation must continue to be checked directly against the original, not inferred from the previous register.
+
+
+## Final reconciliation pass — printed pages 5–19 — 19 December 2026
+
+The original 1729 PDF was revisited through the read-only SentinelX source path. The SHA-256 returned for the page renders remained `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`, matching the preserved source identity. The review below records additional line-level findings and supersedes earlier assumptions where they conflict.
+
+### Additional corrections applied
+
+| Page | Original printing | Manuscript action |
+|---:|---|---|
+| 8 | `so renowned for the quickest proficiency in that Art` | Removed an accidental duplicated phrase introduced during the previous italic-span edit. The wording now occurs once, with the full printed phrase italicised. |
+| 15 | `Mares` and `Sows` are italic; intervening words are roman | Narrowed the Markdown italics from the whole phrase to `their Mares` and `Sows` only. |
+| 16 | `Cloaths, nor Houshold Furniture` | Restored the printed comma after `Cloaths`. |
+| 17 | `Instruments that promote Foreign Luxury` | Removed an unsupported comma after `Instruments`. |
+| 17 | `nor act any longer like the Jews` | Restored the printed verb `act`; removed the transcription's `acting`. |
+| 18 | `although perhaps I cou'd name a Country` | Restored the printed contraction `cou'd`; did not silently modernise it to `could`. |
+
+Manuscript commits for this pass:
+- Pages 8 and 16–18: `b74003562708a0e5f933911f60358fedf5b67fdb`.
+- Page 15 italic boundary: `72ddf8bb912c193dd87fecd0e78a688492aa547b`.
+
+### Final page-by-page reconciliation notes
+
+- **Pages 5–10:** the prior source checks and additional corrections recorded above were compared with the current manuscript. Page 7 `Substract` is confirmed as printed. Page 8's duplicated phrase has now been removed. Page 10's catchword `good` is joined once to `good Boiled` on page 10; the page's final catchword `four` is joined once to page 11.
+- **Pages 11–15:** the page images confirm the corrections to punctuation and historical spellings recorded above. The page 11/12 join `and` + `and Service` is represented once as `and Service`; page 12/13 `Court,` is not duplicated. Page 15's final divided word is `Improve-` and continues as `ment` on page 16.
+- **Pages 16–19:** the page images confirm `Carcases` on page 16, the list punctuation and wording corrected above, the continuation `Trou-` + `ble` as `Trouble`, and `a-` + `voided` as `avoided`. The catchword `Of` at the foot of page 16 begins the next sentence on page 17 and is included once.
+- The closing paragraph on page 19 and the printer's `FINIS.` are present in the working manuscript. The title-page display on printed page 5 remains separate from the continuous essay text and must be included in production design.
+
+### One punctuation item still requiring a definitive magnified reading
+
+On page 19, the punctuation immediately after `Heart` in `I profess in the Sincerity of my Heart ... that I` is visually ambiguous at the available page render. The current manuscript retains a comma, but this mark must be resolved from a magnified source crop before the text is declared fully collated. Do not change it by grammatical preference.
+
+### Status and acceptance
+
+The latest corrections have been committed and the current manuscript has been fetched again from the working branch. The source-based comparison has materially improved, but this is not a proof that every character and punctuation mark across all fifteen pages has been independently checked twice. The page 19 punctuation mark above remains open, and the complete line-by-line audit and full typographic proof are not accepted as finished.
+
+**WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.** Keep PR #1 as draft. No merge, print authorisation or Volume 002.
