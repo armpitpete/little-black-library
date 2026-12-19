@@ -535,3 +535,18 @@ No unresolved source-text discrepancy remains in this verification pass. Two pro
 The digitised scan's reuse terms and attribution must also be checked before publication.
 
 **The independent manuscript-text verification gate is now passed. This is not editorial acceptance and is not printing authorisation.** PR #1 remains open and in draft. Do not merge or print. Do not begin Volume 002. Await the user's explicit editorial acceptance before proceeding to production.
+## User editorial acceptance — 19 December 2026
+
+**ACCEPTED.** The user explicitly accepted Volume 001 on 19 December 2026, following the completed 244-group reconciliation and independent manuscript-text verification.
+
+This acceptance closes the editorial manuscript-text gate. It authorises progression to the next production stage: typesetting and final proof.
+
+### Still outstanding
+
+- Apply and verify actual small-cap styling.
+- Reproduce the title-page elements, headpiece, decorated initial and spaced FINIS.
+- Generate the production proof PDF and inspect it at print size against the original 1729 scan.
+- Verify italic rendering, page layout, paragraph and page transitions in the typeset output.
+- Check the digitised scan's reuse terms and attribution before publication.
+
+**Acceptance is not printing authorisation.** Do not print or publish without a separate explicit approval. Do not begin Volume 002 until the Volume 001 production proof has been completed and accepted.
