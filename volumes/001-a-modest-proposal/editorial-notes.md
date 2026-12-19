@@ -20,10 +20,10 @@ The supplied University of Virginia PDF and EPUB contain the same transcription.
 | Mrriage | Marriage | Previously reported as confirmed; reconfirm during systematic collation |
 | degressed | digressed | Previously reported as confirmed; reconfirm during systematic collation |
 | disoblinging | disobliging | Previously reported as confirmed; reconfirm during systematic collation |
-| stay the Carcass | Unresolved: OCR resembles “flea the Carcass”; Gutenberg gives “flay the Carcass” | Withdraw earlier “stay” conclusion; inspect scan page 11 directly |
+| stay the Carcass | flea the Carcass | Correct UVA transcription to the exact printed reading “flea”; confirmed visually on scan page 11 |
 | Sallmanaazor | Sallmanaazor | Retain provisionally; confirm visually and investigate historical identification separately |
 
-The 300 dpi OCR pass is advisory only. Its output contains many character recognition errors, particularly around long-s, ligatures, capitals and worn type. It cannot establish a reading without visual examination of the printed page.
+Direct visual inspection of scan page 11 confirms the printed words “may flea the Carcass”. The reading “stay” is a transcription error; “flay” is a modernised/variant reading and is not what this scan prints. Retain “flea” in the reader's text.\n\nThe 300 dpi OCR pass is advisory only. Its output contains many character recognition errors, particularly around long-s, ligatures, capitals and worn type. It cannot establish a reading without visual examination of the printed page.
 
 ## Other spelling differences
 
