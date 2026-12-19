@@ -15,7 +15,7 @@ This register records the continuous collation of the essay against the original
 
 ## Collation status — 19 December 2026
 
-**Status: PARTIAL — fresh independent source audit in progress.** The earlier claim that continuous textual collation of pages 5–19 was complete is withdrawn. Earlier correction tables and page-join records are provisional until independently rechecked against the original page images. Final editorial acceptance remains pending. The volume is **not approved for printing**, and Volume 002 must not begin.
+**Status: SOURCE-COMPARISON PASS COMPLETE; INDEPENDENT VERIFICATION IN PROGRESS.** The page-by-page comparison pass is recorded below. The independent verification has since found at least one further punctuation mismatch on page 18, now corrected. A complete change-to-evidence reconciliation is still required; final editorial acceptance remains pending. The volume is **not approved for printing**, and Volume 002 must not begin.
 
 Primary witness used:
 
@@ -415,3 +415,8 @@ The original uses small capitals for `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `
 **The page-by-page source comparison pass is complete, but editorial acceptance is not.** The next check must independently verify the corrected manuscript against the register and source, including all punctuation and italic boundaries, before typesetting. No PDF has yet been approved or proofed.
 
 **WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.**
+
+
+### Independent verification — page 18 punctuation correction — 19 December 2026
+
+A fresh 140-DPI render of printed page 18 from the preserved PDF confirms a colon after the italicised word `ENGLAND` in `...no Danger in disobliging ENGLAND: For this kind of Commodity...`. The manuscript had a full stop. This was corrected to a colon. This finding demonstrates that the preceding source-comparison pass did not capture every punctuation mark. The independent verification remains open and no claim of complete punctuation acceptance is made.
