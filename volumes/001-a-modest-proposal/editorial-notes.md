@@ -141,12 +141,12 @@ The original PDF was accessed through the authorised read-only SentinelX path. I
 
 - **Page 5:** the opening text and printed forms `Streets`, `Roads`, `Cabbin-Doors`, `Female Sex`, `Children` and `Rags` were checked. The manuscript's wording, capitals and punctuation already match the visible reading. Markdown italics were restored for the clearly italicised spans `Streets, the Roads and Cabbin-Doors` and `Rags`.
 - **Page 6:** the continuation of the opening paragraph was checked. Markdown italics were restored for `Mothers`, `helpless Infants`, `Thieves`, `dear Native Country, to fight for the Pretender in Spain` and `Barbadoes`. The source line break divides `livelyhood`; the continuous text correctly removes the line-end hyphen.
-- **Page 7:** the source visibly reads `it's Dam`. The manuscript was corrected from `its Dam` to `it's Dam` and the decision is recorded above. The reading `Substract` still requires a final magnified character check.
+- **Page 7:** the source visibly reads `it's Dam`. The manuscript was corrected from `its Dam` to `it's Dam` and the decision is recorded above. At the time of this entry, `Substract` was unresolved. It was subsequently confirmed from the original page 7 image and is now closed; retain the printed spelling `Substract`. 
 - **Page 8:** the page image was checked. It prints `Livelyhood` (without a hyphen) and `Children die`; the current manuscript already has these readings. The page's paragraph and punctuation sequence is consistent with the current manuscript in the inspected passage.
 
 The page 5–6 markup repair is commit `6d2ebec9d0cd68c59aba42687bbd25a110e3423e`. The page 7 manuscript correction is commit `b000ad83449d1786452f4fbfb8b5848e1386511d`.
 
-**Scope limitation:** this fresh visual audit has not yet completed pages 9–19, nor independently rechecked every italic span, small-cap word or page join. Earlier broad claims of complete collation and complete page-transition verification are not accepted as proof. Those checks remain open until re-performed and recorded page by page.
+**Historical scope limitation at the time of this entry:** pages 9–19 and the full typographic/page-join checks had not yet been freshly reviewed. The subsequent consolidated page-by-page source audit below supersedes this limitation.
 
 
 ### Page 9 — fresh visual comparison
