@@ -68,7 +68,7 @@ Prefer small, faithful decorative elements from the original scan. The new editi
 
 ## Outstanding source checks
 
-- [ ] Magnified confirmation of the page 7 readings recorded in the editorial register.
+- [x] Confirm page 7 `Substract` and `it's Dam` against the original page image.
 - [ ] Final typeset proof check of all italics and small capitals.
 - [ ] Check rights and reuse terms for the digitised scan and record required attribution.
 - [ ] Extract and test selected decorative elements at actual print size.
