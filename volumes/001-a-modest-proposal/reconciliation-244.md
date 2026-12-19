@@ -143,7 +143,7 @@ The OCR pass is a locator only. The controlling witness is the original page ima
 | 125 | 15 | Punctuation | : | . | other advantages might be enumerated : For instance , the addition of | : → .  | VERIFIED against the cited printed page image |
 | 126 | 15 | Capitalisation | instance | Instance | might be enumerated : For instance , the addition of some thousand | instance → Instance  | VERIFIED against the cited printed page image |
 | 127 | 15 | Capitalisation | addition | Addition | : For instance , the addition of some thousand Carcases in our | addition → Addition  | VERIFIED against the cited printed page image |
-| 128 | 15 | Wording/spelling | Carcases | Carcasses | the addition of some thousand Carcases in our exportation of Barreled Beef | Carcases → Carcasses [REJECTED: restored to Carcases in current manuscript]  | REJECTED — restored to original scan reading |
+| 128 | 15 | Wording/spelling | Carcases | Carcasses | the addition of some thousand Carcases in our exportation of Barreled Beef | Carcases → Carcasses [confirmed: page 15 spelling restored] | VERIFIED against the cited printed page image |
 | 129 | 15 | Capitalisation | exportation | Exportation | some thousand Carcases in our exportation of Barreled Beef . The Propagation | exportation → Exportation  | VERIFIED against the cited printed page image |
 | 130 | 15 | Wording/spelling | Barreled | Barrell'd | Carcases in our exportation of Barreled Beef . The Propagation of Swines | Barreled → Barrell'd  | VERIFIED against the cited printed page image |
 | 131 | 16 | Capitalisation | destruction | Destruction | among us by the great destruction of Pigs , too frequent at | destruction → Destruction  | VERIFIED against the cited printed page image |
