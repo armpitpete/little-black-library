@@ -438,3 +438,8 @@ The independent verification also found the additional page 18 colon after `ENGL
 ### Independent italic-span correction — page 12 — 19 December 2026
 
 The original page 12 image shows the complete closing phrase `how well so ever intended` in italic type. The working manuscript had this phrase in roman type. The complete phrase has now been italicised. This is an additional omission not captured by the earlier register's wording-only note for the same passage.
+
+
+### Independent italic-boundary correction — page 5 — 19 December 2026
+
+The original page 5 image shows `Streets`, `Roads` and `Cabbin-Doors` in italics, while the connecting words `the` and `and` are roman. The working manuscript had incorrectly italicised the whole phrase. It has been corrected to three separate italic spans. This is another formatting omission not made explicit in the earlier correction register.
