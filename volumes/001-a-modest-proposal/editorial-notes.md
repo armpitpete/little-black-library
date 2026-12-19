@@ -324,3 +324,12 @@ Direct visual comparison of the original page images identified three further pu
 The 140-DPI page images were rendered from the preserved PDF, SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`. Manuscript commit: `3cb1346508d62f2787d84577e03aa4874170c01b`.
 
 These are additional confirmed punctuation corrections. They reinforce that earlier claims of complete punctuation collation were premature. The remaining pages and the full manuscript still require line-by-line checking.
+
+
+### Page 13 — italic boundary correction — 19 December 2026
+
+The fresh page 13 image shows that the italic emphasis is applied to the individual words `dying`, `rotting`, `cold`, `famine`, `filth` and `vermin`; the intervening conjunctions and prepositions are roman. The manuscript previously italicised the entire phrase. It has been corrected to preserve the individual word-level emphasis.
+
+The same page shows `Play-House` and `Assemblies` italicised, with the intervening comma and `and` outside the italic spans. The manuscript markup has been narrowed accordingly.
+
+Manuscript commit: `b9b5f4bebb1c57fc6d73163f325b46b094f6249f`. Source: printed page 13, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
