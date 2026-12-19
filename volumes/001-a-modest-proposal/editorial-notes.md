@@ -122,3 +122,12 @@ The three previously identified uncertain readings are not the complete outstand
 ## Explanatory page
 
 Prepare one concise page only after acceptance. Include useful historical context and significant editorial decisions, not routine punctuation or capitalisation changes.
+
+
+## Additional scan-confirmed correction — page 7
+
+| Working manuscript reading | Original 1729 printed reading | Decision | Evidence |
+|---|---|---|---|
+| “from its Dam” | “from it's Dam” | Correct the manuscript to preserve the apostrophe visible in the original printing. | Original PDF, printed page 7 (PDF page 7); source SHA-256: 90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c. |
+
+This is a confirmed transcription correction, not a modernization. It does not close the wider collation of pages 5–19.
