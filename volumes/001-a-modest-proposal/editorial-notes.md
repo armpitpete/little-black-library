@@ -159,3 +159,45 @@ The original page 9 image was inspected against the current manuscript. Confirme
 - The printed catchword `good` at the foot of page 9 joins to `good Boiled` on page 10; the catchword must not be duplicated in the continuous text.
 
 Manuscript correction commit: `55747edb8c19786058967ad51ce4b321b81afada`.
+
+
+## Fresh source audit — printed pages 10–19 — 19 December 2026
+
+The original PDF was rendered one page at a time through the authorised read-only SentinelX route. Every render returned the same SHA-256 as the preserved source manifest: `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
+
+This was a fresh visual comparison pass. It checked the visible text, paragraph continuity, distinctive spellings and typographic emphasis. It is not yet an independent character-by-character proof of every word and punctuation mark; the final exhaustive collation remains open.
+
+| Printed page | Fresh comparison findings and manuscript action | Page join |
+|---:|---|---|
+| 10 | Confirmed `28 Pounds`, `tolerably`, `Begger's Child`, `Nutriment`, `Rags included`, and `Carcass`. Restored italic emphasis for `solar`, `tolerably`, `French`, `Cottagers, Labourers`, `Farmers` and `per Annum`; the existing italic spans for `March`, `Fish being a prolifick Dyet`, `Roman Catholick Countries`, `after Lent`, `Popish Infants` and `Number of Papists` were checked. | Page 9 catchword `good` joins to `good Boiled` at the start of page 10; do not duplicate it. Page 10 ends with catchword `four`. |
+| 11 | Confirmed `flea the Carcass` and the continuation `four Dishes`. Restored italic `Dublin`; checked `as I must confess the Times require`, `Gloves for Ladies`, `Summer Boots for fine Gentlemen`, `roasting Pigs` and `a true Lover of his Country`. | Page 10 catchword `four` joins to `four Dishes`; page 11 ends with catchword `and`. |
+| 12 | Checked the continuation `and Service`, the descriptions of the males and females, and the Sallmanaazor passage. Restored italic `Sallmanaazor`, `Formosa`, `London`, `Persons of Quality`, `prime Dainty`, `Majesty's prime Minister of State` and `Mandarins`. | Page 11 catchword `and` joins to `and Service`; page 12 ends with catchword `Court,`. |
+| 13 | Checked the continuation `Court, in Joints from the Gibbet`, the paragraph on aged and infirm people, and the return to the proposal's advantages. Restored italic `in Joints from the Gibbet`; confirmed the existing italic sequence `dying, and rotting, by cold and famine, and filth, and vermin`. | Page 12 catchword `Court,` joins to the page 13 opening; page 13 ends with catchword `For`. |
+| 14 | Checked the first four numbered advantages and their wording. Restored italics for `First`, `Secondly`, `Thirdly`, `Fourthly`, both occurrences of `per Annum), and `Gentlemen of Fortune`; checked the existing italic spans for `Number of Papists`, `deliver the Kingdom to the Pretender`, `so many good Protestants`, `Tithes against their Conscience, to an Episcopal Curate), and `Money a Thing unknown`. | Page 13 catchword `For` joins to `For First`; page 14 ends with catchword `Fifthly,`. |
+| 15 | Checked the fifth and sixth advantages and the transition to further advantages. Restored italics for `Fifthly`, `Sixthly`, `fond` and `Swines Flesh`; corrected unsupported emphasis by removing italics from `as expensive as they please` and narrowing `too frequent a Practice` to italic `frequent` only. | Page 14 catchword `Fifthly,` joins to the page 15 opening; page 15 ends with the divided word `Improve-`. |
+| 16 | Checked the continuation `Improvement`, the Dublin market calculation and the start of the objections section. Restored italics for `Bacon`, `Pigs`, `Lord Mayor's Feast` and `Dublin`. Existing italic spans in `merry Meetings`, `Weddings and Christenings`, the Ireland qualification and the list of alternative expedients were checked. | Page 15 `Improve-` + page 16 `ment` reads `Improvement`; page 16 ends with catchword `Of`. |
+| 17 | Checked the continuation of the list of alternative expedients, the sentence ending `them in Practice`, and the beginning of the final argument. The list remains italic throughout; `LAPLANDERS` and `TOPINAMBOO` remain uppercase to represent small capitals pending final typeset verification. | Page 16 catchword `Of` joins to `Of utterly rejecting`; page 17 ends with `Trou-`. |
+| 18 | Checked the continuation `ble`, the England/exportation passage and the two final questions. Removed unsupported italics from `the Author or Authors`; restored italics to `First` and `Secondly`. Existing italic spans for `disobliging ENGLAND` and `although perhaps I could name a Country, which would be glad to eat up our whole Nation without it` were checked. | Page 17 `Trou-` + page 18 `ble` reads `Trouble`; page 18 ends with `a-`. |
+| 19 | Checked the closing argument and final paragraph. Restored italics for `Oppression of Land-lords`; narrowed the final paragraph's italics to `Publick Good of my Country, by advancing our Trade, providing for Infants, relieving the Poor, and giving some Pleasure to the Rich`. The surrounding sentences are roman in the original. `FINIS.` remains italic. | Page 18 `a-` + page 19 `voided` reads `avoided`; no catchword duplication. |
+
+### Fresh audit commits
+
+- Page 10 italics: `8fd9ee158caf9230f09535029ec9c450dc1f71ed`.
+- Page 11 italics: `25f3cc133fc43dcc38406dd36faf0369b23d378f`.
+- Page 12 italics: `47f5a10807c65a2200ed9a042d48597c2a8ef0a1`.
+- Page 13 italics: `8983c5063c2250673d081557d9f93cf05024a470`.
+- Page 14 italics: `e68f46607b3af2756dc0ab395ff9c38c431d4149`.
+- Page 15 italics corrected: `74eb55d48ea5770cd773f99711b5be9c1b77dfca`.
+- Page 16 italics: `f01f124576a4edc818a2b3ffda4c299c19d5d9d5`.
+- Page 18 emphasis: `86f859925f0b118c521052aa9f76e9e73018acf4`.
+- Page 19 italic scope: `f54905890cb4512f3319ba643e16df249a19ed05`.
+
+### Remaining checks
+
+1. Complete an exhaustive word-and-punctuation collation of pages 5–19, not just the visual/typographic pass recorded above.
+2. Magnify and resolve page 7 `Substract`.
+3. Recheck every italic span and every small-cap word, especially all-cap words within italic passages.
+4. Reconcile the entire editorial register against the actual current manuscript diff; remove any stale or unsupported claims.
+5. Verify every page join from the source images, then typeset and inspect the PDF only after editorial collation is accepted.
+
+**Status remains NOT ACCEPTED — NOT READY TO PRINT.** PR #1 remains draft. No printing approval and no Volume 002.
