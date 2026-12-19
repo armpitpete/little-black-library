@@ -38,7 +38,7 @@ Infant's flesh will be in Season throughout the Year, but more plentiful in Marc
 
 I have already computed the Charge of nursing a Beggars Child (in which list I reckon all Cottagers, Labourers, and four fifths of the Farmers) to be about two Shillings per Annum, Rags Included; and I believe no Gentleman would repine to give Ten Shillings for the Carcass of a good fat Child, which, as I have said, will make four Dishes of excellent Nutritive Meat, when he hath only some particular friend, or his own Family to Dine with him. Thus the Squire will learn to be a good Landlord, and grow popular among his Tenants, the Mother will have Eight Shillings neat profit, and be fit for Work till she produces another Child.
 
-Those who are more thrifty (as I must confess the Times require) may stay the Carcass; the Skin of which, Artificially dressed, will make admirable Gloves for Ladies, and Summer Boots for fine Gentlemen.
+Those who are more thrifty (as I must confess the Times require) may flea the Carcass; the Skin of which, Artificially dressed, will make admirable Gloves for Ladies, and Summer Boots for fine Gentlemen.
 
 As to our City of Dublin, Shambles may be appointed for this purpose, in the most convenient parts of it, and Butchers we may be assured will not be wanting; although I rather recommend buying the Children alive, and dressing them hot from the Knife, as we do roasting Pigs.
 
