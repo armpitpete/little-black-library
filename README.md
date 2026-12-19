@@ -55,7 +55,7 @@ The collection may cover literature, philosophy, poetry, history, politics, scie
 
 This short satirical work is the first test of the complete process: source verification, editorial preparation, introduction, typesetting, printing and hand binding.
 
-The University of Virginia PDF and EPUB are working sources, not scans of the original 1729 pamphlet. Textual checking and editorial decisions are still in progress. The volume is not yet a verified or finished edition.
+The University of Virginia PDF and EPUB are working sources, not scans of the original 1729 pamphlet. Continuous textual collation of the essay pages 5–19 has been completed. Final editorial acceptance, magnified reading checks, typography proof and rights review remain outstanding. **Not for printing.**
 
 ## Sources and reuse
 
