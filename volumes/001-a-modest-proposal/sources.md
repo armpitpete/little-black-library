@@ -77,3 +77,14 @@ Prefer small, faithful decorative elements from the original scan. The new editi
 ## Verification rule
 
 Do not treat OCR output or repeated wording on websites as independent confirmation. Prefer the original printed page for disputed readings; use scholarly editions and independent transcriptions as supporting evidence.
+
+
+## Production image rights assessment — 19 December 2026
+
+The USU Digital Exhibits item record identifies the 1729 source as coming from Eighteenth Century Collections Online, The British Library, and its Rights field explicitly states **Public Domain**. The British Library's published policy says it does not seek to claim new copyright in digitised public-domain works, while reminding reusers to check third-party rights and item-specific terms. The USU item record states no additional restriction. The source attribution is preserved in the production edition note and in `production/rights-and-attribution.md`.
+
+- USU item record: https://exhibits.usu.edu/items/show/17745
+- British Library copyright guidance: https://bl.libguides.com/copyright/copying-at-the-british-library
+- British Library terms: https://www.bl.uk/terms
+
+The original floral rules, landscape woodcut and ornamental initial are used as small design elements. This records the published rights statements reviewed; it is not a legal opinion.
