@@ -6,22 +6,24 @@
 
 ## Purpose
 
-The first volume is the prototype for the collection's editorial, design, printing and hand-binding process.
+The first volume is the pilot for the collection's editorial, design, printing and hand-binding process.
 
 ## Current status
 
-**Original scan inspected; full text verification still in progress.**
+**Complete working transcription prepared; comparison against the full 1729 scan in progress. Not for printing.**
 
 | Stage | Status |
 |---|---|
 | Identify working sources | Complete |
+| Transcribe complete UVA text into manuscript | Complete |
 | Compare supplied UVA PDF and EPUB | Complete; same transcription |
 | Inspect original 1729 scan | Complete |
-| Check five disputed readings against original | Complete |
-| Verify complete text line by line | Outstanding |
-| Prepare reading manuscript | Outstanding |
+| Check five previously disputed readings | Complete |
+| Compare every paragraph against original pages | In progress |
+| Resolve remaining textual differences | Outstanding |
+| Approve reader's text | Outstanding |
 | Write introduction and end notes | Outstanding |
-| Check rights and attribution for text and images | Outstanding |
+| Check rights and image attribution | Outstanding |
 | Design pocket-book layout | Outstanding |
 | Print and hand-bind | Outstanding |
 | Inspect and record finished edition | Outstanding |
@@ -33,10 +35,9 @@ The first volume is the prototype for the collection's editorial, design, printi
 - Retain historical language where it remains understandable.
 - Correct clear transcription errors using the original printing as evidence.
 - Explain useful historical context and significant editorial changes on one page at the end.
-- Consider using selected original 1729 decorative elements, subject to checking scan reuse terms and print quality.
-- Give the new edition its own clear, readable pocket-book design.
-- Do not describe the text as verified until the complete comparison is finished.
+- Keep the UVA source transcription distinguishable from the corrected reader's text until collation is complete.
+- Do not describe the text as verified or print-ready until the complete comparison is finished.
 
 ## Completion
 
-The volume is complete when the manuscript and sources have been checked, rights have been assessed, the print file has been inspected, and a physical copy has been printed, bound and checked.
+The volume is complete when the text and sources have been checked, rights have been assessed, the print file has been inspected, and a physical copy has been printed, bound and checked.
