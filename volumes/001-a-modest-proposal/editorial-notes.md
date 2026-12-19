@@ -311,3 +311,16 @@ The latest corrections have been committed and the current manuscript has been f
 The final punctuation uncertainty is closed. A 500-DPI crop was rendered directly from printed page 19 of the preserved original PDF (source SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`). The glyph after `Heart` is a semicolon. The manuscript now reads `I profess in the Sincerity of my Heart; that I`. The crop was inspected visually; no grammatical inference was used.
 
 The temporary crop was created only for inspection and is not part of the publication source set.
+
+
+### Additional punctuation corrections — pages 16 and 19 — 19 December 2026
+
+Direct visual comparison of the original page images identified three further punctuation mismatches:
+
+- **Page 16:** the paragraph ending `But this, and many others, I omit being studious of Brevity:` ends with a colon in the printing, not a full stop. The manuscript now retains the colon.
+- **Page 19:** the source reads `as they have since gone through; by the Oppression of Land-lords`; the manuscript comma after `through` has been corrected to a semicolon.
+- **Page 19:** the source reads `the Want of common Sustenance; with neither House nor Cloaths`; the manuscript comma after `Sustenance` has been corrected to a semicolon.
+
+The 140-DPI page images were rendered from the preserved PDF, SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`. Manuscript commit: `3cb1346508d62f2787d84577e03aa4874170c01b`.
+
+These are additional confirmed punctuation corrections. They reinforce that earlier claims of complete punctuation collation were premature. The remaining pages and the full manuscript still require line-by-line checking.
