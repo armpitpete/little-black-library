@@ -40,7 +40,9 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 15–16 | `Yearly Child`; `Barrell'd Beef` on page 15; `Carcases` on page 16; `merry Meetings` | Corrected `Yearling`; restored the printed double-l spelling `Barrell'd`; retained the page-specific spelling `Carcases` on page 16. |
 | 16–17 | `and ’twas indeed`; `Glimpse of Hope`; `put them in Practice` | Restored the contraction and printed wording/capitalisation. Small-cap words are represented in uppercase in the text. |
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
-| 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |\n| 16 | `Brevity:` | Restored the printed colon rather than a full stop. |\n| 19 | Semicolons after `Heart`, `Trade`, `through` and `Sustenance`; `FINIS.` | Restored the punctuation visible in the original scan; preserved the closing printer's end mark. |
+| 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |
+| 16 | `Brevity:` | Restored the printed colon rather than a full stop. |
+| 19 | Semicolons after `Heart`, `Trade`, `through` and `Sustenance`; `FINIS.` | Restored the punctuation visible in the original scan; preserved the closing printer's end mark. |
 
 The manuscript now uses Markdown italics for clearly confirmed emphases. Uppercase `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `ENGLAND` represent the scan's small capitals; the final design should use actual small-cap styling.
 
