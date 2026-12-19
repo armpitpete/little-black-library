@@ -4,8 +4,6 @@ This register records significant textual decisions and material needed for the 
 
 ## Editorial approach
 
-Use the Little Black Library's reader-first standard:
-
 - Preserve the author's meaning, voice and character.
 - Retain historical language where its meaning is clear.
 - Correct demonstrable errors where reliable evidence establishes the intended reading.
@@ -13,19 +11,19 @@ Use the Little Black Library's reader-first standard:
 - Avoid interrupting the main text with footnotes.
 - Explain useful historical context and significant editorial changes on one page at the end.
 
-## Readings checked against the 1729 scan
+## Readings requiring collation
 
-The supplied University of Virginia PDF and EPUB contain the same transcription. The following checks use the page images of the original 1729 printing supplied for this project.
+The supplied University of Virginia PDF and EPUB contain the same transcription. They are one textual witness, not two independent confirmations. The following readings have been identified for checking against the supplied 1729 page images.
 
-| University of Virginia reading | 1729 printed reading | Decision |
+| University of Virginia reading | Candidate original reading | Current decision |
 |---|---|---|
-| Mrriage | Marriage | Correct transcription error to “Marriage” |
-| degressed | digressed | Correct transcription error to “digressed” |
-| disoblinging | disobliging | Correct transcription error to “disobliging” |
-| stay the Carcass | stay the Carcass | Retain “stay”; do not substitute Gutenberg's “flay” |
-| Sallmanaazor | Sallmanaazor | Retain the printed spelling; historical identification can be explained separately if useful |
+| Mrriage | Marriage | Previously reported as confirmed; reconfirm during systematic collation |
+| degressed | digressed | Previously reported as confirmed; reconfirm during systematic collation |
+| disoblinging | disobliging | Previously reported as confirmed; reconfirm during systematic collation |
+| stay the Carcass | Unresolved: OCR resembles “flea the Carcass”; Gutenberg gives “flay the Carcass” | Withdraw earlier “stay” conclusion; inspect scan page 11 directly |
+| Sallmanaazor | Sallmanaazor | Retain provisionally; confirm visually and investigate historical identification separately |
 
-These readings are visible in the supplied scan: “Marriage” on scan page 10, “Sallmanaazor” on scan page 13, “digressed” on scan page 14, and “disobliging” on scan page 18. “stay the Carcass” appears on scan page 12.
+The 300 dpi OCR pass is advisory only. Its output contains many character recognition errors, particularly around long-s, ligatures, capitals and worn type. It cannot establish a reading without visual examination of the printed page.
 
 ## Other spelling differences
 
@@ -33,19 +31,20 @@ The University of Virginia text retains forms such as `melancholly`, `lively-hoo
 
 Gutenberg often gives modernised forms. These differences must not automatically be treated as errors. Retain historical spellings where supported by the original printing and where they remain readable.
 
-## Current editorial decisions
+## Current editorial position
 
-The five readings above have been checked against the supplied original scan. The first three are clear transcription errors and should be corrected in the reader's text. “stay the Carcass” and “Sallmanaazor” should be retained as printed.
+The master manuscript is currently a complete UVA-based working transcription. It is not yet the corrected reader's text. No reading should be changed solely because OCR or a modern transcription suggests an alternative.
 
-This is not yet a complete line-by-line verification of the whole essay.
+Complete the page-by-page collation first. Record each substantive difference with its scan page, source reading, proposed reading, evidence and decision.
 
 ## Decision record
 
-For each further intervention, record:
-- The reading in the source transcription.
+For each intervention, record:
+- The reading in the UVA transcription.
+- The exact reading visible in the 1729 printing.
 - The reading used in the Little Black Library edition.
-- The classification (for example, OCR, transcription, printing error or readability change).
-- The evidence supporting the decision.
+- Classification (OCR error, transcription error, original printing, spelling variation or readability change).
+- Evidence and scan page.
 - Whether it needs to appear on the explanatory page.
 
 ## Explanatory page
