@@ -423,3 +423,12 @@ The original uses small capitals for `IRELAND`, `LAPLANDERS`, `TOPINAMBOO` and `
 ### Independent verification — page 18 punctuation correction — 19 December 2026
 
 A fresh 140-DPI render of printed page 18 from the preserved PDF confirms a colon after the italicised word `ENGLAND` in `...no Danger in disobliging ENGLAND: For this kind of Commodity...`. The manuscript had a full stop. This was corrected to a colon. This finding demonstrates that the preceding source-comparison pass did not capture every punctuation mark. The independent verification remains open and no claim of complete punctuation acceptance is made.
+
+
+### Independent change-inventory check — 19 December 2026
+
+The current manuscript was compared with the original manuscript on `main` using a token-level diff of the essay body, excluding Markdown emphasis markers and document metadata. The comparison identifies **244 contiguous token-change groups**. This is not a count of 244 errors: groups include spelling/wording, punctuation, capitalisation and other editorial changes. It is a complete delta inventory that must be reconciled against the source images and the correction register. The current register records the major decisions and many page-specific corrections, but it does not yet provide a one-to-one evidence reference for every delta group. Therefore the requirement that no undocumented manuscript changes remain is **not yet passed**.
+
+The independent verification also found the additional page 18 colon after `ENGLAND`, now corrected and recorded above. The working manuscript and editorial register were retrieved again from the branch after the correction. The page 18 correction does not close the wider delta-reconciliation requirement.
+
+**Verification gate remains OPEN.** Do not begin typesetting, merge PR #1, authorise printing or begin Volume 002.
