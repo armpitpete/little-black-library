@@ -32,14 +32,7 @@ https://exhibits.usu.edu/items/show/17745
 
 The catalogue identifies the item as the 1729 publication, sourced from Eighteenth Century Collections Online and the British Library, published by S. Harding in Dublin and reprinted by J. Roberts in London. The catalogue marks the item public domain.
 
-The user supplied a 20-page scan of this copy. The page images have now been inspected. It includes:
-- Two title-page designs.
-- Decorative floral rules and printer's ornaments.
-- A landscape woodcut above the opening text.
-- An ornamental initial at the beginning of the essay.
-- The complete essay and its final page.
-
-The scan is a useful source both for textual verification and for considering historical design elements in the Little Black Library edition.
+The user-supplied scan contains 20 pages: title matter, the complete essay, and final publisher's material. It includes two title-page designs, decorative rules and printer's ornaments, a landscape woodcut above the opening text, and an ornamental initial.
 
 ## Bibliographical record
 
@@ -54,11 +47,12 @@ The record identifies the 1729 imprint, Sarah Harding, Jonathan Swift, ESTC numb
 - The supplied University of Virginia PDF has seven pages: title matter followed by the complete essay.
 - The supplied EPUB contains the same essay text.
 - The PDF and EPUB are internally consistent copies of one transcription, not independent confirmation of the original printing.
-- The complete 20-page scan of the 1729 copy has been inspected visually.
-- The original scan confirms the printed readings “Marriage”, “digressed” and “disobliging” where the University of Virginia transcription has “Mrriage”, “degressed” and “disoblinging”.
-- The original scan appears to print “stay the Carcass”; do not replace this with “flay” on the strength of modern transcriptions alone.
-- The original scan prints “Sallmanaazor”. Preserve this pending further historical investigation; do not silently normalise it to “Psalmanaazor”.
-- The scan is approximately 1,900 × 2,700 pixels per page, suitable for testing small decorative crops. Final print quality must be checked from the extracted assets.
+- The complete 20-page scan has been inspected visually.
+- Three readings have previously been identified in the scan as “Marriage”, “digressed” and “disobliging”, correcting UVA's “Mrriage”, “degressed” and “disoblinging”. These should be reconfirmed during the systematic collation.
+- The scan's spelling of “Sallmanaazor” has been recorded; preserve pending final visual confirmation and historical investigation.
+- A 300 dpi OCR pass has now been run over scan pages 5–19, the pages containing the essay. OCR output is an aid to locating differences, not an authority for the printed reading. It contains substantial recognition errors and must be checked against the page images.
+- The OCR pass raises a material question about the phrase UVA transcribes as “stay the Carcass”: the high-resolution OCR reads a form resembling “flea the Carcass”. The previous claim that the scan confirms “stay” is therefore withdrawn pending direct visual inspection of scan page 11 (the page containing this passage). Do not silently choose “stay” or “flay” yet.
+- OCR output is stored locally as `sources/original-1729-ocr-300dpi.txt`, with per-page text files in `sources/original-1729-ocr-300dpi/`. The combined OCR SHA-256 is `2fbe34b1507fe3df30861113f5a85a0d489284a84c3c3e1fd2c626c25da22242`.
 
 ## Image reuse
 
@@ -69,6 +63,8 @@ Prefer small, faithful decorative elements from the original scan. The new editi
 ## Outstanding source checks
 
 - [ ] Complete a line-by-line comparison of the essay against the 1729 page images.
+- [ ] Inspect scan page 11 directly and resolve “stay” / “flea” / “flay the Carcass”.
+- [ ] Reconfirm the three previously identified corrections against the page images.
 - [ ] Resolve any remaining uncertain readings.
 - [ ] Check the rights and reuse terms for the digitised scan and record the required attribution.
 - [ ] Extract and test selected decorative elements at actual print size.
@@ -77,4 +73,4 @@ Prefer small, faithful decorative elements from the original scan. The new editi
 
 ## Verification rule
 
-Do not treat repeated wording on websites as independent confirmation unless their source relationship is known. Prefer the original printed page for disputed readings; use scholarly editions and independent transcriptions as supporting evidence.
+Do not treat OCR output or repeated wording on websites as independent confirmation. Prefer the original printed page for disputed readings; use scholarly editions and independent transcriptions as supporting evidence.
