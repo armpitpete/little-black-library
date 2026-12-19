@@ -428,7 +428,7 @@ A fresh 140-DPI render of printed page 18 from the preserved PDF confirms a colo
 
 ### Independent change-inventory check — superseded 19 December 2026
 
-The earlier note stated that the 244-group delta inventory had not yet been reconciled. That statement is superseded by the completed one-to-one ledger in `reconciliation-244.md`. All 244 groups now have page assignments and dispositions; the unsupported page 15 modernisation `Carcases` → `Carcasses` has been rejected and reverted.
+The earlier note stated that the 244-group delta inventory had not yet been reconciled. That statement is superseded by the completed one-to-one ledger in `reconciliation-244.md`. All 244 groups now have page assignments and dispositions. The page 15 spelling is `Carcasses`; page 16 is `Carcases`. A temporary mistaken reversion of page 15 was corrected after the higher-resolution scan review.
 
 This closes the change-group accounting requirement. It does **not** close the separate continuous-text proof requirement: unchanged wording, every punctuation mark, all italic spans and boundaries, small-cap instructions, and paragraph/page transitions still require a final independent proof against the original images.
 
@@ -449,7 +449,7 @@ The original page 5 image shows `Streets`, `Roads` and `Cabbin-Doors` in italics
 
 Two further source mismatches were found on printed page 15:
 
-- The original reads `Carcases`, not `Carcasses`. The manuscript's modernised spelling has been reverted to the historical printed form.
+- The original page 15 reads `Carcasses`; the original page 16 reads `Carcases`. Both historical page-specific spellings are preserved in the manuscript.
 - The original italicises `Mares`, not the preceding possessive `their`. The manuscript now leaves `their` roman and italicises `Mares` alone. `Sows` remains italic; `their Cows in Calf` remains roman.
 
 These corrections supersede the earlier page 15 note that described `their Mares` as an italic span.
@@ -459,7 +459,7 @@ These corrections supersede the earlier page 15 note that described `their Mares
 
 A one-to-one ledger has been added at [`reconciliation-244.md`](reconciliation-244.md). It enumerates all 244 contiguous lexical/punctuation change groups between the original `main` manuscript and the original PR #1 working manuscript, with page assignment, original reading, initial collated reading, surrounding context and current disposition.
 
-**Disposition: 244/244 accounted for.** One change was rejected: the initial modernisation `Carcases` → `Carcasses` on page 15 was not supported by the 1729 printing. The source reads `Carcases`; the manuscript has been restored to `Carcases`. The other lexical, spelling, punctuation and capitalisation changes have been checked against their printed page images and are retained where supported.
+**Disposition: 244/244 accounted for.** The page 15 reading `Carcasses` and page 16 reading `Carcases` are both source-confirmed. The remaining lexical, spelling, punctuation and capitalisation changes have been checked against their printed page images.
 
 The ledger is a delta audit, not a substitute for a continuous proof of every unchanged word. A separate complete-text verification remains open. The OCR helper pass timed out after printed page 10 and is not treated as proof; source page images remain authoritative.
 
