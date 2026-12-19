@@ -37,7 +37,7 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 | 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
 | 11–13 | `parts of it; and Butchers`; `Practice; (although...)`; `how well so ever intended`; `crucifyed`; `accidently` | Corrected punctuation and restored the original printed spellings `crucifyed` and `accidently`; preserved the two-word reading `so ever`. |
 | 14 | `Tithes`; `Maintenance`; `lyable to Distress`; `Money a Thing unknown` | Corrected spelling, removed an inserted article and restored capitals. |
-| 15–16 | `Yearly Child`; `Barrell'd Beef` on page 15; `Carcases` on page 16; `merry Meetings` | Corrected `Yearling`; restored the printed double-l spelling `Barrell'd`; retained the page-specific spelling `Carcases` on page 16. |
+| 15–16 | `Yearly Child`; `Barrell'd Beef` on page 15; `Carcases` on pages 15–16; `merry Meetings` | Corrected `Yearling`; restored the printed double-l spelling `Barrell'd`; retained the page-specific spelling `Carcases` on page 16. |
 | 16–17 | `and ’twas indeed`; `Glimpse of Hope`; `put them in Practice` | Restored the contraction and printed wording/capitalisation. Small-cap words are represented in uppercase in the text. |
 | 18 | `disobliging`; `Consistence`; `two Millions of Pounds Ster.`; `Beggers`; `these Inclemencies of Weather` | Corrected transcription errors and restored the printed forms. |
 | 13 | `dying`, `rotting`, `cold`, `famine`, `filth`, `vermin`; `Play-House`; `Assemblies` | Restricted italics to the printed words; intervening conjunctions and prepositions remain roman. |
@@ -282,7 +282,7 @@ The original 1729 PDF was revisited through the read-only SentinelX source path.
 | Page | Original printing | Manuscript action |
 |---:|---|---|
 | 8 | `so renowned for the quickest proficiency in that Art` | Removed an accidental duplicated phrase introduced during the previous italic-span edit. The wording now occurs once, with the full printed phrase italicised. |
-| 15 | `Mares` and `Sows` are italic; intervening words are roman | Narrowed the Markdown italics from the whole phrase to `their Mares` and `Sows` only. |
+| 15 | `Mares` and `Sows` are italic; intervening words are roman | Narrowed the Markdown italics to `Mares` and `Sows` only; `their` remains roman. |
 | 16 | `Cloaths, nor Houshold Furniture` | Restored the printed comma after `Cloaths`. |
 | 17 | `Instruments that promote Foreign Luxury` | Removed an unsupported comma after `Instruments`. |
 | 17 | `nor act any longer like the Jews` | Restored the printed verb `act`; removed the transcription's `acting`. |
