@@ -29,11 +29,11 @@ The University of Virginia PDF and EPUB are one transcription, not independent w
 
 | Page(s) | Printed reading / decision | Editorial action |
 |---:|---|---|
-| 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country` | Restored printed spelling, capitals and punctuation; removed line-division hyphenation in `livelyhood`. |
+| 5–6 | `Cabbin-Doors`; `Beggars of the Female Sex`; `Infants, who`; `Stroling`; `Native Country`; page 6 comma after `Thoughts` | Retained printed spellings; restored the missing comma after `Thoughts`; removed line-division hyphenation in `livelyhood`; corrected missed italic spans on pages 5–6 (`Beggars`, `all in Rags`, `heels`, `Mothers`, `Fathers`, `is, in the present deplorable state of the Kingdom`, `professed Beggers`, `Schemes of our Projectors`). |
 | 6 | `is, in the present deplorable state of the Kingdom,`; `common-wealth would`; `professed Beggers` | Restored commas, removed an inserted comma, and retained the printed `Beggers` spelling. |
-| 7–8 | `Solar a Year`; `Livelyhood`; `Children die`; `...provided for, which...` | Restored word order, spelling, punctuation and paragraph continuity. `Substract` is retained provisionally pending magnified confirmation. |
+| 7–8 | `it's Dam`; `Solar a Year`; `Livelyhood`; `Children die`; `Substract`; `...provided for, which...` | Confirmed `it's Dam` and the printed spelling `Substract` from the original page images; checked the other listed readings. Corrected missed italic spans on page 7 (`Scraps`, `Parents`, `Parish`, `Women`) and page 8 (`by Stealing` only, `Cavan`, `so renowned for the quickest proficiency in that Art`). |
 | 9 | `Boiled`; `Marriage`; `Fricasie`; `Ragoust`; no comma after `may` in `may at a year Old`; italic `London`, `Sheep, black Cattle, or Swine`, and `one Male` | Corrected transcription errors, removed the unsupported comma after `may`, restored confirmed italic spans and retained the printed historical forms. |
-| 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included,` | Corrected spelling, number, punctuation and original spelling of `Begger's`. The earlier register entry `Beggar's Child` was wrong and is superseded. |
+| 10 | `tolerably`; `28 Pounds`; `Nutriment`; `Begger's Child`; `Rags included`; no comma after `Parents` or `said`; italic `Winter` | Corrected spelling and number; removed two commas absent from the printing; restored the italic `Winter`; retained the printed spelling `Begger's`. |
 | 11 | `flea the Carcass` | Visually confirmed. The printed verb is **flea**; the earlier OCR uncertainty about `stay` or `flay` is closed. |
 | 12–13 | `Sallmanaazor`; `how well soever intended`; `younger Labourers`; `pine away for want` | Retained the printed name and restored exact wording. |
 | 14 | `Tithes`; `Maintenance`; `lyable to Distress`; `Money a Thing unknown` | Corrected spelling, removed an inserted article and restored capitals. |
@@ -201,3 +201,27 @@ This was a fresh visual comparison pass. It checked the visible text, paragraph 
 5. Verify every page join from the source images, then typeset and inspect the PDF only after editorial collation is accepted.
 
 **Status remains NOT ACCEPTED — NOT READY TO PRINT.** PR #1 remains draft. No printing approval and no Volume 002.
+
+
+### Exhaustive comparison — additional confirmed corrections, 19 December 2026
+
+The page images were revisited at higher resolution. This pass found that the earlier visual/typographic audit had missed several details; therefore, its claims of complete italic verification must not be relied upon.
+
+**Confirmed manuscript corrections in this pass:**
+
+- Page 5: restored italic emphasis to `Beggars` and `all in Rags`.
+- Page 6: restored the comma after `Thoughts`; restored italic emphasis to `heels`, `Mothers`, `Fathers`, `is, in the present deplorable state of the Kingdom`, `professed Beggers` and `Schemes of our Projectors`.
+- Page 7: confirmed the original spelling `Substract` (not modernised to `Subtract`); restored italic emphasis to `Scraps`, `Parents`, `Parish` and `Women murdering their Bastard Children`.
+- Page 8: narrowed the italic span to `by Stealing` (not `Livelyhood by Stealing`); restored italics to `Cavan` and `so renowned for the quickest proficiency in that Art`.
+- Page 10: removed the unsupported commas in `most of the Parents seem` and `as I have said will make`; restored italic `Winter`.
+
+Manuscript commits for this pass:
+- Page 5: `fc021f510d2bad2b6177e169e964ba818c387f0c`.
+- Page 6: `910c3c3dc2ef77f181026c152542e53aa8fb3b99` and `dc5bb4fea7845cfba947551574fc536b06882ee4`.
+- Page 7: `f31bd5564f26fd4028a50ea30d165c3eb154523c`.
+- Page 8: `34520692fe41bd587982aba89e684f4e4623499f`.
+- Page 10: `4755085b5a2591c857273041aff46061b4a033c9` and `dc5bb4fea7845cfba947551574fc536b06882ee4`.
+
+The source spelling `Substract` is now resolved from the image. It is retained as printed, not treated as a typographical error.
+
+**Important limitation:** these corrections are evidence-backed, but they do not yet amount to a complete independent word-and-punctuation collation of every line on pages 5–19. That task remains open. The current manuscript has not been accepted, and the PDF has not been produced or proofed.
