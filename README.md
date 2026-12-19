@@ -8,8 +8,6 @@ The project brings together reading, research, editorial work, book design, home
 
 The collection is not defined by a fixed target number. Its value lies in the quality and significance of the works selected, the care taken in preparing each edition, and the knowledge and practical skills gained while building the library.
 
-> **The ambition is not simply to own a library, but to make one.**
-
 ---
 
 ## Why the project exists
