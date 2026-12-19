@@ -8,9 +8,9 @@ This file records the sources used to prepare the reading text and supporting ma
 
 https://anthology.lib.virginia.edu/work/Swift/swift-modest-proposal
 
-The supplied PDF and EPUB have both been inspected. They reproduce the same University of Virginia transcription; they are not independent textual witnesses.
+The supplied PDF and EPUB reproduce the same University of Virginia transcription. They are not independent textual witnesses.
 
-The University's editorial statement says that original spelling and capitalisation are retained, with long-s and ligatures modernised, and that the transcription has been checked against first editions where possible. The PDF and EPUB therefore provide a useful working text, but not a substitute for checking disputed readings against the printed page.
+The University's editorial statement says that original spelling and capitalisation are retained, with long-s and ligatures modernised, and that the transcription has been checked against first editions where possible. The transcription is useful as a working text, but disputed readings must be checked against the printed page.
 
 ## Comparison text
 
@@ -22,7 +22,7 @@ https://www.gutenberg.org/files/1080/1080-h/1080-h.htm
 
 https://www.gutenberg.org/cache/epub/1080/pg1080.txt
 
-Gutenberg is useful for identifying variant readings. Its text uses modernised spelling and punctuation in many places, so it must not be treated as a diplomatic transcription of the 1729 printing.
+Gutenberg is useful for identifying variant readings. Its text modernises spelling and punctuation in places; it is not a diplomatic transcription of the 1729 printing.
 
 ## Digitised 1729 copy
 
@@ -30,9 +30,16 @@ Gutenberg is useful for identifying variant readings. Its text uses modernised s
 
 https://exhibits.usu.edu/items/show/17745
 
-The catalogue identifies the item as the 1729 publication, sourced from Eighteenth Century Collections Online and the British Library, published by S. Harding in Dublin and reprinted by J. Roberts in London. It is catalogued as public domain.
+The catalogue identifies the item as the 1729 publication, sourced from Eighteenth Century Collections Online and the British Library, published by S. Harding in Dublin and reprinted by J. Roberts in London. The catalogue marks the item public domain.
 
-The item links to a digitised document viewer. The record and a title-page image have been located, but the text pages have not yet been inspected closely enough to settle the disputed readings.
+The user supplied a 20-page scan of this copy. The page images have now been inspected. It includes:
+- Two title-page designs.
+- Decorative floral rules and printer's ornaments.
+- A landscape woodcut above the opening text.
+- An ornamental initial at the beginning of the essay.
+- The complete essay and its final page.
+
+The scan is a useful source both for textual verification and for considering historical design elements in the Little Black Library edition.
 
 ## Bibliographical record
 
@@ -46,19 +53,27 @@ The record identifies the 1729 imprint, Sarah Harding, Jonathan Swift, ESTC numb
 
 - The supplied University of Virginia PDF has seven pages: title matter followed by the complete essay.
 - The supplied EPUB contains the same essay text.
-- A token-level comparison of the PDF and EPUB text extractions found no substantive wording difference; one apparent difference was caused by line-break spacing around a parenthesis.
-- The essay's final paragraph is present in both files.
-- The PDF and EPUB are therefore internally consistent copies of one transcription, not independent confirmation of the original printing.
-- Comparison with Gutenberg identifies several readings requiring review; see `editorial-notes.md`.
+- The PDF and EPUB are internally consistent copies of one transcription, not independent confirmation of the original printing.
+- The complete 20-page scan of the 1729 copy has been inspected visually.
+- The original scan confirms the printed readings “Marriage”, “digressed” and “disobliging” where the University of Virginia transcription has “Mrriage”, “degressed” and “disoblinging”.
+- The original scan appears to print “stay the Carcass”; do not replace this with “flay” on the strength of modern transcriptions alone.
+- The original scan prints “Sallmanaazor”. Preserve this pending further historical investigation; do not silently normalise it to “Psalmanaazor”.
+- The scan is approximately 1,900 × 2,700 pixels per page, suitable for testing small decorative crops. Final print quality must be checked from the extracted assets.
+
+## Image reuse
+
+The underlying 1729 work and its original typographic ornaments are public domain. The reuse terms for the digitised scan itself must still be checked and recorded separately before publication. Preserve source attribution and do not assume that the scan's hosting institution imposes no conditions merely because the underlying work is public domain.
+
+Prefer small, faithful decorative elements from the original scan. The new edition should have its own readable pocket-book layout rather than reproduce the old page design wholesale.
 
 ## Outstanding source checks
 
-- [ ] Obtain page images of the text pages in the 1729 copy.
-- [ ] Check every disputed reading against those images.
-- [ ] Check the complete essay, not just the currently identified words.
+- [ ] Complete a line-by-line comparison of the essay against the 1729 page images.
+- [ ] Resolve any remaining uncertain readings.
+- [ ] Check the rights and reuse terms for the digitised scan and record the required attribution.
+- [ ] Extract and test selected decorative elements at actual print size.
 - [ ] Record the exact edition represented by each source.
-- [ ] Record the rights and licence terms for each modern transcription, scan and supplementary source.
-- [ ] Record attribution required for any material reused in the finished edition.
+- [ ] Record rights and attribution for every modern transcription or supplementary source used.
 
 ## Verification rule
 
