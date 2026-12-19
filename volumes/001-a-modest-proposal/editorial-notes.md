@@ -4,7 +4,7 @@ This register records significant textual decisions and material needed for the 
 
 ## Editorial approach
 
-Use the Little Black Library reader-first standard:
+Use the Little Black Library's reader-first standard:
 
 - Preserve the author's meaning, voice and character.
 - Retain historical language where its meaning is clear.
@@ -13,33 +13,35 @@ Use the Little Black Library reader-first standard:
 - Avoid interrupting the main text with footnotes.
 - Explain useful historical context and significant editorial changes on one page at the end.
 
-## Full-text comparison
+## Readings checked against the 1729 scan
 
-The supplied University of Virginia PDF and EPUB contain the same transcription. They are not independent witnesses.
+The supplied University of Virginia PDF and EPUB contain the same transcription. The following checks use the page images of the original 1729 printing supplied for this project.
 
-Comparison with Project Gutenberg identifies the following readings. Gutenberg often modernises spelling, so its version is evidence of a variant reading, not proof of the original 1729 wording.
-
-| University of Virginia reading | Gutenberg / comparison reading | Assessment |
+| University of Virginia reading | 1729 printed reading | Decision |
 |---|---|---|
-| Mrriage | marriage | Intended word is clear; inspect 1729 page before classifying the source error |
-| degressed | digressed | Context strongly suggests “digressed”; inspect original |
-| disoblinging | disobliging | Intended meaning is clear; inspect original |
-| stay the Carcass | flay the carcass | Strong candidate for a transcription or printing error: the following words refer to the skin being dressed. Inspect original page |
-| Sallmanaazor | Psalmanaazor | Historical name variant; do not normalise without checking the 1729 page and historical reference |
+| Mrriage | Marriage | Correct transcription error to “Marriage” |
+| degressed | digressed | Correct transcription error to “digressed” |
+| disoblinging | disobliging | Correct transcription error to “disobliging” |
+| stay the Carcass | stay the Carcass | Retain “stay”; do not substitute Gutenberg's “flay” |
+| Sallmanaazor | Sallmanaazor | Retain the printed spelling; historical identification can be explained separately if useful |
+
+These readings are visible in the supplied scan: “Marriage” on scan page 10, “Sallmanaazor” on scan page 13, “digressed” on scan page 14, and “disobliging” on scan page 18. “stay the Carcass” appears on scan page 12.
 
 ## Other spelling differences
 
 The University of Virginia text retains forms such as `melancholly`, `lively-hood`, `Stroling`, `Substract`, `lyable`, `seazed`, `encreased`, `glympse` and `intailing`.
 
-Gutenberg often gives modernised forms. These differences must not automatically be treated as errors. Check the original printing and retain historical forms where they are authentic and readable.
+Gutenberg often gives modernised forms. These differences must not automatically be treated as errors. Retain historical spellings where supported by the original printing and where they remain readable.
 
 ## Current editorial decisions
 
-No disputed reading has yet been approved as a correction to the 1729 text. The likely intended readings above are working hypotheses only.
+The five readings above have been checked against the supplied original scan. The first three are clear transcription errors and should be corrected in the reader's text. “stay the Carcass” and “Sallmanaazor” should be retained as printed.
+
+This is not yet a complete line-by-line verification of the whole essay.
 
 ## Decision record
 
-For each confirmed intervention, record:
+For each further intervention, record:
 - The reading in the source transcription.
 - The reading used in the Little Black Library edition.
 - The classification (for example, OCR, transcription, printing error or readability change).
