@@ -19,7 +19,7 @@
 
 ## Visual first pass
 
-The complete 16-page proof was rendered and reviewed in page contact sheets. The cover, blank versos, interior title page, opening woodcut and decorated initial, running headers, page numbers, closing FINIS and edition note are present. No obvious clipping, missing text or misplaced page furniture was seen in this first pass.
+The complete 16-page proof was rendered and reviewed in page contact sheets. The cover, blank versos, interior title page, opening woodcut and decorated initial, running headers, page numbers, closing FINIS and edition note are present. No obvious clipping, missing text or misplaced page furniture was seen in this first pass. This was a layout inspection, not the final print-size comparison against each source page.
 
 ## Corrections made
 
@@ -34,4 +34,4 @@ The complete 16-page proof was rendered and reviewed in page contact sheets. The
 - Verify binding allowance against the eventual measured paper and binding.
 - Confirm the final cover wrap and imposition profile when physical dimensions are known.
 
-**Status: FIRST PROOF BUILT; FINAL PROOF ACCEPTANCE PENDING. Printing is not authorised.**
+**Status: FIRST PROOF BUILT; FINAL PROOF ACCEPTANCE PENDING. The PDF and selected source assets remain in Merrin's isolated production worktree pending transfer to the repository. Printing is not authorised.**
