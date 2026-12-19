@@ -474,3 +474,64 @@ These corrections are now in the working manuscript. They are outside the 244 le
 ### Acceptance status
 
 **Editorial acceptance remains pending.** The 244 lexical groups are accounted for, but the independent continuous proof of the complete corrected text, punctuation, all italic spans, small-cap instructions and paragraph/page transitions must still be completed before typesetting. No production PDF, printing or Volume 002 is authorised.
+
+## Independent final manuscript proof — 19 December 2026
+
+**Textual verification result: PASS. Editorial acceptance: PENDING.**
+
+This section supersedes earlier dated notes that described the 244-group reconciliation or the continuous source-to-markup proof as still open.
+
+### 1. Change reconciliation
+
+- All **244/244** lexical and punctuation change groups are individually listed in reconciliation-244.md.
+- Each entry has a printed-page assignment, original reading, initial collated reading, surrounding context and an explicit source decision.
+- All 244 entries are source-verified. The page-specific spellings are retained: Carcasses on page 15 and Carcases on page 16.
+- No undocumented lexical or punctuation changes remain in the original 244-group comparison.
+
+### 2. Complete source-text comparison
+
+- All fifteen original page images, printed pages 5–19, were reviewed against the continuous manuscript.
+- OCR was used only to locate text; it was not treated as authoritative where the historic typeface produced errors or timeouts.
+- Wording, historical spelling, punctuation and capitalisation were checked against the original page images.
+- Confirmed historical forms include Substract, it's Dam, crucifyed, accidently, Barrell'd, cou'd, page 15 Carcasses and page 16 Carcases.
+- The additional page 18 colon after italicised ENGLAND is present.
+
+### 3. Italics
+
+The continuous manuscript was checked against the source italic spans. The following missed or over-broad boundaries found during independent verification have been corrected:
+
+- Page 5: separate italic spans for Streets, Roads and Cabbin-Doors; connecting words remain roman.
+- Page 12: how well so ever intended is italic throughout.
+- Page 15: Mares and Sows are italic; their and their Cows in Calf remain roman.
+- Earlier corrections to pages 6–13 and 15–19 are retained as recorded in the page-by-page register.
+
+No unresolved italic-span reading remains in the working manuscript. Actual typeface rendering still requires a later typeset proof.
+
+### 4. Small capitals
+
+The source's small-cap words are completely identified and represented in the working text:
+
+- IRELAND
+- LAPLANDERS
+- TOPINAMBOO
+- ENGLAND
+
+The production instruction is to apply actual small-cap styling, not merely uppercase letters. The title-page heading, subtitle, headpiece, decorated initial and spaced FINIS. are also recorded as production elements. Their visual execution is not part of this manuscript-text pass.
+
+### 5. Paragraphs and page transitions
+
+- The continuous manuscript contains **34 paragraphs**; paragraph boundaries were checked against the source page layout.
+- All **14 page transitions** from page 5 to page 19 are reconciled in the register.
+- Catchwords and divided words are joined once, without duplication.
+- Page breaks have not been converted into paragraph breaks.
+
+### 6. Remaining work and decision
+
+No unresolved source-text discrepancy remains in this verification pass. Two production-stage checks remain outside the textual gate:
+
+1. Apply actual small-cap styling and reproduce the recorded title-page and page furniture.
+2. Inspect the resulting typeset proof at print size, including italic rendering and the Cabbin-Doors line treatment.
+
+The digitised scan's reuse terms and attribution must also be checked before publication.
+
+**The independent manuscript-text verification gate is now passed. This is not editorial acceptance and is not printing authorisation.** PR #1 remains open and in draft. Do not merge or print. Do not begin Volume 002. Await the user's explicit editorial acceptance before proceeding to production.
