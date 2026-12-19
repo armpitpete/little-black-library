@@ -550,3 +550,22 @@ This acceptance closes the editorial manuscript-text gate. It authorises progres
 - Check the digitised scan's reuse terms and attribution before publication.
 
 **Acceptance is not printing authorisation.** Do not print or publish without a separate explicit approval. Do not begin Volume 002 until the Volume 001 production proof has been completed and accepted.
+
+## Production milestone — first proof generated — 19 December 2026
+
+The user accepted the editorial manuscript on 19 December 2026. A first typeset proof has now been generated using the existing Pandoc/XeLaTeX toolchain, without changing Book System OS or creating a new publishing service.
+
+- Trim: 110 × 178 mm.
+- PDF: 16 pages.
+- Word comparison: 3,393/3,393 words match the accepted manuscript after accounting for the image-based decorated initial and line-end hyphenation.
+- Punctuation sequence: matches the accepted manuscript.
+- Fonts: all four font subsets embedded.
+- Overfull lines: 0.
+- Missing characters: 0.
+- Small caps: IRELAND, LAPLANDERS, TOPINAMBOO and ENGLAND are marked for actual small-cap rendering.
+- Original floral rules, landscape woodcut and ornamental initial are included.
+- A single explanatory page is included.
+
+The first PDF is a single-page reading proof with a front-cover concept, not a final printer-imposed file or full cover wrap. The Miniature Book Imposer's accepted profiles do not currently include 110 × 178 mm, so no unverified imposition profile has been created.
+
+The initial visual pass found no obvious clipping or missing page furniture. Final print-size inspection of every page, exact italic/small-cap visual verification and binding-margin review remain open. **Printing is not authorised.**
