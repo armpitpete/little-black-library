@@ -354,3 +354,10 @@ Manuscript commit: `71eaa8d2a1afbb32531ff1d9bcd5d6fb544d8b3e`. Source: printed p
 The fresh page 7 image shows `just dropt from it's Dam` in italics. This phrase was not italicised in the current manuscript. It has now been restored. The other visible italic spans in the checked passage — `Scraps`, `Parents`, `Parish`, `wanting Food and Raiment`, `voluntary Abortions`, `Women murdering their Bastard Children`, `poor innocent Babes` and `the present Distresses of the Kingdom` — were compared with the current markup.
 
 Manuscript commit: `385f16ff68c9dbff942dbefc145a71a88a6d83ac`. Source: printed page 7, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
+
+
+### Page 6 — punctuation correction — 19 December 2026
+
+The page 6 source reads `Fathers, is in the present deplorable state of the Kingdom,` with no comma after `is`. The manuscript had an unsupported comma after `is`; it has been removed. The italic span remains `is in the present deplorable state of the Kingdom`.
+
+Manuscript commit: `15f448dcc09d15e5a2ac51f3dd910e5af1d4332f`. Source: printed page 6, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
