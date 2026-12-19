@@ -69,7 +69,7 @@ Paragraph boundaries follow the printed paragraphs. Page transitions and catchwo
 
 ## Remaining uncertainties and acceptance checks
 
-1. **Page 7 — `Substract`:** retained as the apparent printed spelling, but the letter sequence needs one final magnified check before acceptance.
+1. **Page 7 — `Substract`: CLOSED.** The 180-DPI original page image clearly reads `Substract`; retain this historical printed spelling, not `Subtract`.
 2. **Page 7 — `it's Dam`:** the original page image visibly prints `it's Dam`. The manuscript has been corrected from `its Dam` to `it's Dam`; the earlier uncertainty is closed.
 3. **Page 5 — `Cabbin-Doors`:** the original page image reads `Cabbin-Doors`. The existing manuscript spelling is retained; confirm once more in the final print-size proof.
 4. **Typography:** the confirmed italic spans are marked in Markdown. The final typeset proof must still be compared against the scan for every italic span and the exact small-cap treatment.
@@ -225,3 +225,29 @@ Manuscript commits for this pass:
 The source spelling `Substract` is now resolved from the image. It is retained as printed, not treated as a typographical error.
 
 **Important limitation:** these corrections are evidence-backed, but they do not yet amount to a complete independent word-and-punctuation collation of every line on pages 5–19. That task remains open. The current manuscript has not been accepted, and the PDF has not been produced or proofed.
+
+
+### Additional production-source note — title page
+
+Printed page 5 contains the title-page display, not just the opening essay paragraph. It reads:
+
+- `A MODEST PROPOSAL`
+- `For preventing the Children of poor People from being a Burthen to their Parents or Country, and for making them Beneficial to the Publick.`
+
+The continuous reading manuscript intentionally starts with the essay text and does not reproduce this title-page display in its body. The typeset production must nevertheless preserve the full title and subtitle, with title-page typography treated separately from the essay's running text. The scan also contains an ornamental headpiece and a decorated initial; their use in the pocket edition remains a production decision, not an editorial-text correction.
+
+### Exhaustive collation status after latest corrections
+
+The following source-based corrections have now been applied and retrieved again from the working branch:
+
+- Page 5: italic `Beggars` and `all in Rags` restored.
+- Page 6: missing comma after `Thoughts` restored; missed italic spans corrected.
+- Page 7: `Substract` confirmed as printed; missed italic spans corrected.
+- Page 8: `Livelyhood` returned to roman while `by Stealing` remains italic; `Cavan` and the full `so renowned...` span italicised.
+- Page 10: unsupported commas after `Parents` and `said` removed; italic `Winter` restored.
+
+The current manuscript's Markdown emphasis markers are balanced (224 asterisks; even count). This is a syntax sanity check only, not proof that every italic span is correct.
+
+The page images have been reviewed visually and several line-level corrections have been applied. **The exhaustive word-and-punctuation collation across every line of pages 5–19 is still not complete.** In particular, pages 11–19 still require a separate punctuation/wording pass beyond the visual and typographic review. Do not describe the manuscript as fully collated.
+
+**Status: WORKING DRAFT — NOT ACCEPTED — NOT READY TO PRINT.**
