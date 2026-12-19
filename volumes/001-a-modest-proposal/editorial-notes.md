@@ -340,3 +340,10 @@ Manuscript commit: `b9b5f4bebb1c57fc6d73163f325b46b094f6249f`. Source: printed p
 The fresh page 10 image confirms a colon after `Year` in `and in a solar Year: if tolerably nursed`; the manuscript comma was corrected to a colon. The italic emphasis in `by lessening the Number of Papists among us` applies to `Papists` only, not the words `Number of`; the manuscript markup was narrowed accordingly.
 
 Manuscript commit: `2e06793a4ad7535715df2c1f6fd990d778ab46f9`. Source: printed page 10, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
+
+
+### Page 8 — complete italic span restored — 19 December 2026
+
+The fresh page 8 image shows the entire phrase `so renowned for the quickest proficiency in that Art` in italics. The current manuscript had italicised only `the quickest proficiency in that Art`, leaving `so renowned for` in roman. The full phrase is now italicised.
+
+Manuscript commit: `71eaa8d2a1afbb32531ff1d9bcd5d6fb544d8b3e`. Source: printed page 8, original PDF SHA-256 `90d35947e017736e26bb65e15c0200388eb5bfdc9eaa39dd9270e90e01c22a0c`.
