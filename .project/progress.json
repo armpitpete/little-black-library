@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "authority": "volumes/001-a-modest-proposal/README.md",
+  "project_type": "book-collection",
+  "note": "Volume 001 only. Editorial acceptance is recorded by the owner on 19 December 2026 for the exact open, unmerged PR #1 candidate. Main remains the older working transcription; this progress record does not promote the candidate, accept the production proof, authorise printing or set a denominator for the collection. No overall percentage.",
+  "stages": [
+    {
+      "id": "volume_001_collation",
+      "label": "Vol 001 — collation groups reconciled (accepted candidate)",
+      "completed": 244,
+      "total": 244,
+      "evidence": "Public PR #1 exact head 85b669de07a47362a1ee7ae025f68ac0e9f7e03b, editorial authority / 244-group reconciliation"
+    },
+    {
+      "id": "volume_001_editorial_acceptance",
+      "label": "Vol 001 — editorial candidate acceptance",
+      "completed": 1,
+      "total": 1,
+      "evidence": "PR #1; explicit owner acceptance 2026-12-19; candidate remains unmerged"
+    },
+    {
+      "id": "volume_001_initial_proof",
+      "label": "Vol 001 — first typeset proof generated",
+      "completed": 1,
+      "total": 1,
+      "evidence": "PR #1, first 16-page Pandoc/XeLaTeX proof; not final acceptance"
+    },
+    {
+      "id": "volume_001_final_proof",
+      "label": "Vol 001 — final print-size proof acceptance",
+      "completed": 0,
+      "total": 1,
+      "evidence": "PR #1 remaining production gates; final proof inspection not accepted"
+    },
+    {
+      "id": "volume_001_physical_proof",
+      "label": "Vol 001 — printed and bound proof acceptance",
+      "completed": 0,
+      "total": 1,
+      "evidence": "PR #1 restrictions; printing not authorised"
+    }
+  ],
+  "overall": {
+    "enabled": false
+  }
+}
